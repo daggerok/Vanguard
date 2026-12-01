@@ -72,12 +72,12 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Nov 27 2026",
-      "ytd": 15.88,
+      "asOfDate": "Nov 30 2026",
+      "ytd": 15.77,
       "yr1": 18.89,
-      "yr3": 14.35,
-      "yr5": 4.83,
-      "yr10": 9.3,
+      "yr3": 14.36,
+      "yr5": 5.17,
+      "yr10": 9.46,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -563,9 +563,9 @@
     ],
     "pageSize": 250,
     "totalRows": 355,
-    "asOfDate": "2026-11-26",
+    "asOfDate": "2026-11-27",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Nov 26 2026"
+    "asOf": "Nov 27 2026"
   },
   "history": {
     "pages": [
@@ -576,9 +576,9 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4116,
-    "asOfDate": "2026-11-27",
+    "totalRows": 4117,
+    "asOfDate": "2026-11-30",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Nov 27 2026"
+    "asOf": "Nov 30 2026"
   }
 }
