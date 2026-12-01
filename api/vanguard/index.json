@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:01:32.092Z",
+  "generatedAt": "2026-12-01T06:32:43.176Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -43,7 +43,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -1.16,
-          "yr1": -0.74,
+          "yr1": -1.49,
           "yr3": 4.14,
           "yr5": 0.04,
           "yr10": 2.01,
@@ -62,7 +62,7 @@
       },
       "metrics": {
         "ytd": -1.16,
-        "tr1y": -0.74,
+        "tr1y": -1.49,
         "tr3y": 12.95,
         "tr5y": 0.18,
         "tr10y": 22.03,
@@ -167,7 +167,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -2.74,
-          "yr1": -3.85,
+          "yr1": -4.33,
           "yr3": 2.4,
           "yr5": -4.98,
           "yr10": 1.16,
@@ -186,7 +186,7 @@
       },
       "metrics": {
         "ytd": -2.74,
-        "tr1y": -3.85,
+        "tr1y": -4.33,
         "tr3y": 7.39,
         "tr5y": -22.55,
         "tr10y": 12.25,
@@ -663,7 +663,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 1.13,
-          "yr1": -0.49,
+          "yr1": 0.81,
           "yr3": 3.6,
           "yr5": 0.3,
           "yr10": 1.78,
@@ -682,7 +682,7 @@
       },
       "metrics": {
         "ytd": 1.13,
-        "tr1y": -0.49,
+        "tr1y": 0.81,
         "tr3y": 11.21,
         "tr5y": 1.49,
         "tr10y": 19.27,
@@ -911,7 +911,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -5.39,
-          "yr1": -9.27,
+          "yr1": -9.07,
           "yr3": -2.19,
           "yr5": -12.98,
           "yr10": -2.53,
@@ -930,7 +930,7 @@
       },
       "metrics": {
         "ytd": -5.39,
-        "tr1y": -9.27,
+        "tr1y": -9.07,
         "tr3y": -6.41,
         "tr5y": -50.09,
         "tr10y": -22.58,
@@ -1107,7 +1107,7 @@
         "beta1ySpy": 1.11,
         "corr1ySpy": 0.99,
         "upCapture3ySpy": 106.39,
-        "downCapture3ySpy": 123.39,
+        "downCapture3ySpy": 123.38,
         "relStrength3mSpy": -0.8,
         "stressReturnSpy": -12.66,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
@@ -1159,7 +1159,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 10.61,
-          "yr1": 13.06,
+          "yr1": 10.42,
           "yr3": 13.85,
           "yr5": 6.31,
           "yr10": 10.14,
@@ -1178,7 +1178,7 @@
       },
       "metrics": {
         "ytd": 10.61,
-        "tr1y": 13.06,
+        "tr1y": 10.42,
         "tr3y": 47.56,
         "tr5y": 35.77,
         "tr10y": 162.61,
@@ -1231,7 +1231,7 @@
         "beta1ySpy": 1.1,
         "corr1ySpy": 0.85,
         "upCapture3ySpy": 89.59,
-        "downCapture3ySpy": 127.44,
+        "downCapture3ySpy": 127.43,
         "relStrength3mSpy": -1.18,
         "stressReturnSpy": -11.67,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
@@ -1407,7 +1407,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 10.73,
-          "yr1": 15.64,
+          "yr1": 11.09,
           "yr3": 13.5,
           "yr5": 8.53,
           "yr10": 9.3,
@@ -1426,7 +1426,7 @@
       },
       "metrics": {
         "ytd": 10.73,
-        "tr1y": 15.64,
+        "tr1y": 11.09,
         "tr3y": 46.21,
         "tr5y": 50.55,
         "tr10y": 143.33,
@@ -1531,7 +1531,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 7.48,
-          "yr1": 11.21,
+          "yr1": 7.5,
           "yr3": 19.29,
           "yr5": 11.95,
           "yr10": 15.33,
@@ -1550,7 +1550,7 @@
       },
       "metrics": {
         "ytd": 7.48,
-        "tr1y": 11.21,
+        "tr1y": 7.5,
         "tr3y": 69.75,
         "tr5y": 75.84,
         "tr10y": 316.49,
@@ -1655,7 +1655,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 1.17,
-          "yr1": 3.57,
+          "yr1": 0.87,
           "yr3": 18.93,
           "yr5": 10.69,
           "yr10": 17.88,
@@ -1674,7 +1674,7 @@
       },
       "metrics": {
         "ytd": 1.17,
-        "tr1y": 3.57,
+        "tr1y": 0.87,
         "tr3y": 68.24,
         "tr5y": 66.19,
         "tr10y": 418.12,
@@ -1903,7 +1903,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 0.16,
-          "yr1": 0.18,
+          "yr1": 0.36,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -1922,7 +1922,7 @@
       },
       "metrics": {
         "ytd": 0.16,
-        "tr1y": 0.18,
+        "tr1y": 0.36,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -2151,7 +2151,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 12.41,
-          "yr1": 15.41,
+          "yr1": 12.48,
           "yr3": 15.49,
           "yr5": 7.09,
           "yr10": 10.07,
@@ -2170,7 +2170,7 @@
       },
       "metrics": {
         "ytd": 12.41,
-        "tr1y": 15.41,
+        "tr1y": 12.48,
         "tr3y": 54.02,
         "tr5y": 40.82,
         "tr10y": 161.07,
@@ -3515,7 +3515,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 3.39,
-          "yr1": 3.73,
+          "yr1": 3.75,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -3534,7 +3534,7 @@
       },
       "metrics": {
         "ytd": 3.39,
-        "tr1y": 3.73,
+        "tr1y": 3.75,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -3639,7 +3639,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 7.29,
-          "yr1": 9.21,
+          "yr1": 6.58,
           "yr3": 14.52,
           "yr5": 3.66,
           "yr10": 9.98,
@@ -3658,7 +3658,7 @@
       },
       "metrics": {
         "ytd": 7.29,
-        "tr1y": 9.21,
+        "tr1y": 6.58,
         "tr3y": 50.2,
         "tr5y": 19.67,
         "tr10y": 158.85,
@@ -3887,7 +3887,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -1.28,
-          "yr1": -1.12,
+          "yr1": -1.68,
           "yr3": 4.01,
           "yr5": -0.07,
           "yr10": null,
@@ -3906,7 +3906,7 @@
       },
       "metrics": {
         "ytd": -1.28,
-        "tr1y": -1.12,
+        "tr1y": -1.68,
         "tr3y": 12.54,
         "tr5y": -0.35,
         "tr10y": null,
@@ -4383,7 +4383,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 2.19,
-          "yr1": -1.76,
+          "yr1": 3.14,
           "yr3": 12.91,
           "yr5": 4.08,
           "yr10": 13.24,
@@ -4402,7 +4402,7 @@
       },
       "metrics": {
         "ytd": 2.19,
-        "tr1y": -1.76,
+        "tr1y": 3.14,
         "tr3y": 43.95,
         "tr5y": 22.12,
         "tr10y": 246.8,
@@ -4507,7 +4507,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -0.34,
-          "yr1": 0.04,
+          "yr1": -0.57,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -4526,7 +4526,7 @@
       },
       "metrics": {
         "ytd": -0.34,
-        "tr1y": 0.04,
+        "tr1y": -0.57,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -4631,7 +4631,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 0.96,
-          "yr1": 1.06,
+          "yr1": 1.15,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -4650,7 +4650,7 @@
       },
       "metrics": {
         "ytd": 0.96,
-        "tr1y": 1.06,
+        "tr1y": 1.15,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -5251,7 +5251,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 6.31,
-          "yr1": 6.15,
+          "yr1": 6.02,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -5266,11 +5266,11 @@
           "yr10": null,
           "sinceInception": null
         },
-        "derivedFrom": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
+        "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
         "ytd": 6.31,
-        "tr1y": 6.15,
+        "tr1y": 6.02,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -5339,7 +5339,7 @@
         "stressReturnQqq": -0.83,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-11-30",
-        "returnsBasis": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
+        "returnsBasis": "official Vanguard YTD and 1-year returns",
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 43,
@@ -5995,7 +5995,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 21.26,
-          "yr1": 32.91,
+          "yr1": 23.31,
           "yr3": 21.32,
           "yr5": 13.86,
           "yr10": null,
@@ -6014,7 +6014,7 @@
       },
       "metrics": {
         "ytd": 21.26,
-        "tr1y": 32.91,
+        "tr1y": 23.31,
         "tr3y": 78.59,
         "tr5y": 91.4,
         "tr10y": null,
@@ -6243,7 +6243,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 13.07,
-          "yr1": 16.94,
+          "yr1": 12.2,
           "yr3": 14.92,
           "yr5": 9.9,
           "yr10": null,
@@ -6262,7 +6262,7 @@
       },
       "metrics": {
         "ytd": 13.07,
-        "tr1y": 16.94,
+        "tr1y": 12.2,
         "tr3y": 51.76,
         "tr5y": 60.32,
         "tr10y": null,
@@ -6491,7 +6491,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 20.98,
-          "yr1": 30.7,
+          "yr1": 23.49,
           "yr3": 17.96,
           "yr5": 12.27,
           "yr10": null,
@@ -6510,7 +6510,7 @@
       },
       "metrics": {
         "ytd": 20.98,
-        "tr1y": 30.7,
+        "tr1y": 23.49,
         "tr3y": 64.15,
         "tr5y": 78.33,
         "tr10y": null,
@@ -6615,7 +6615,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 0.74,
-          "yr1": 2.06,
+          "yr1": 1.53,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -6634,7 +6634,7 @@
       },
       "metrics": {
         "ytd": 0.74,
-        "tr1y": 2.06,
+        "tr1y": 1.53,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -6863,7 +6863,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 4.27,
-          "yr1": 12.34,
+          "yr1": 8.02,
           "yr3": 15.03,
           "yr5": 8.93,
           "yr10": 9.86,
@@ -6882,7 +6882,7 @@
       },
       "metrics": {
         "ytd": 4.27,
-        "tr1y": 12.34,
+        "tr1y": 8.02,
         "tr3y": 52.2,
         "tr5y": 53.4,
         "tr10y": 156.02,
@@ -7483,7 +7483,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 3.25,
-          "yr1": 3.66,
+          "yr1": 3.63,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -7502,7 +7502,7 @@
       },
       "metrics": {
         "ytd": 3.25,
-        "tr1y": 3.66,
+        "tr1y": 3.63,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -7607,7 +7607,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -0.1,
-          "yr1": 0.15,
+          "yr1": -0.47,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -7626,7 +7626,7 @@
       },
       "metrics": {
         "ytd": -0.1,
-        "tr1y": 0.15,
+        "tr1y": -0.47,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -7855,7 +7855,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 12.88,
-          "yr1": 16.02,
+          "yr1": 11.85,
           "yr3": 16.24,
           "yr5": 10.66,
           "yr10": 13.32,
@@ -7874,7 +7874,7 @@
       },
       "metrics": {
         "ytd": 12.88,
-        "tr1y": 16.02,
+        "tr1y": 11.85,
         "tr3y": 57.06,
         "tr5y": 65.93,
         "tr10y": 249.29,
@@ -8103,7 +8103,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 15.77,
-          "yr1": 18.89,
+          "yr1": 14.59,
           "yr3": 14.36,
           "yr5": 5.17,
           "yr10": 9.46,
@@ -8122,7 +8122,7 @@
       },
       "metrics": {
         "ytd": 15.77,
-        "tr1y": 18.89,
+        "tr1y": 14.59,
         "tr3y": 49.58,
         "tr5y": 28.67,
         "tr10y": 146.96,
@@ -8175,7 +8175,7 @@
         "beta1ySpy": 0.96,
         "corr1ySpy": 0.81,
         "upCapture3ySpy": 89.55,
-        "downCapture3ySpy": 121.97,
+        "downCapture3ySpy": 121.96,
         "relStrength3mSpy": 0.2,
         "stressReturnSpy": -6.33,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
@@ -8351,7 +8351,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 15.44,
-          "yr1": 22.48,
+          "yr1": 16.54,
           "yr3": 14.64,
           "yr5": 7.12,
           "yr10": 8.54,
@@ -8370,7 +8370,7 @@
       },
       "metrics": {
         "ytd": 15.44,
-        "tr1y": 22.48,
+        "tr1y": 16.54,
         "tr3y": 50.68,
         "tr5y": 41.03,
         "tr10y": 126.96,
@@ -8723,7 +8723,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 10.63,
-          "yr1": 9.36,
+          "yr1": 8.16,
           "yr3": 9.41,
           "yr5": 1.61,
           "yr10": 5.83,
@@ -8742,7 +8742,7 @@
       },
       "metrics": {
         "ytd": 10.63,
-        "tr1y": 9.36,
+        "tr1y": 8.16,
         "tr3y": 30.97,
         "tr5y": 8.3,
         "tr10y": 76.27,
@@ -8847,7 +8847,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -6.53,
-          "yr1": -5.3,
+          "yr1": -5.95,
           "yr3": 6.3,
           "yr5": -1.13,
           "yr10": 2.29,
@@ -8866,7 +8866,7 @@
       },
       "metrics": {
         "ytd": -6.53,
-        "tr1y": -5.3,
+        "tr1y": -5.95,
         "tr3y": 20.11,
         "tr5y": -5.53,
         "tr10y": 25.41,
@@ -8971,7 +8971,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 12.12,
-          "yr1": 13.68,
+          "yr1": 11.78,
           "yr3": 15.6,
           "yr5": 7.16,
           "yr10": 11.08,
@@ -8990,7 +8990,7 @@
       },
       "metrics": {
         "ytd": 12.12,
-        "tr1y": 13.68,
+        "tr1y": 11.78,
         "tr3y": 54.48,
         "tr5y": 41.29,
         "tr10y": 185.89,
@@ -9095,7 +9095,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 19.25,
-          "yr1": 25.14,
+          "yr1": 19.81,
           "yr3": 17.53,
           "yr5": 10.33,
           "yr10": 10.43,
@@ -9114,7 +9114,7 @@
       },
       "metrics": {
         "ytd": 19.25,
-        "tr1y": 25.14,
+        "tr1y": 19.81,
         "tr3y": 62.36,
         "tr5y": 63.48,
         "tr10y": 169.63,
@@ -9219,7 +9219,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 8.37,
-          "yr1": 11.75,
+          "yr1": 8.37,
           "yr3": 18.32,
           "yr5": 10.9,
           "yr10": 14.31,
@@ -9238,7 +9238,7 @@
       },
       "metrics": {
         "ytd": 8.37,
-        "tr1y": 11.75,
+        "tr1y": 8.37,
         "tr3y": 65.63,
         "tr5y": 67.76,
         "tr10y": 281.07,
@@ -9467,7 +9467,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 23.59,
-          "yr1": 28.58,
+          "yr1": 24.42,
           "yr3": 19.95,
           "yr5": 12.34,
           "yr10": 11.3,
@@ -9486,7 +9486,7 @@
       },
       "metrics": {
         "ytd": 23.59,
-        "tr1y": 28.58,
+        "tr1y": 24.42,
         "tr3y": 72.56,
         "tr5y": 78.95,
         "tr10y": 191.58,
@@ -10087,7 +10087,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -4.12,
-          "yr1": -7.24,
+          "yr1": -2.58,
           "yr3": 19.32,
           "yr5": 7.89,
           "yr10": 8.54,
@@ -10106,7 +10106,7 @@
       },
       "metrics": {
         "ytd": -4.12,
-        "tr1y": -7.24,
+        "tr1y": -2.58,
         "tr3y": 69.87,
         "tr5y": 46.17,
         "tr10y": 126.85,
@@ -10211,7 +10211,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 15.27,
-          "yr1": 21.58,
+          "yr1": 18.13,
           "yr3": 17.99,
           "yr5": 9.41,
           "yr10": 8.81,
@@ -10230,7 +10230,7 @@
       },
       "metrics": {
         "ytd": 15.27,
-        "tr1y": 21.58,
+        "tr1y": 18.13,
         "tr3y": 64.26,
         "tr5y": 56.79,
         "tr10y": 132.66,
@@ -10583,7 +10583,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 1.35,
-          "yr1": 2.25,
+          "yr1": 1.76,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -10602,7 +10602,7 @@
       },
       "metrics": {
         "ytd": 1.35,
-        "tr1y": 2.25,
+        "tr1y": 1.76,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -10831,7 +10831,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 8.3,
-          "yr1": 14.32,
+          "yr1": 11.4,
           "yr3": 16.46,
           "yr5": 7.78,
           "yr10": null,
@@ -10850,7 +10850,7 @@
       },
       "metrics": {
         "ytd": 8.3,
-        "tr1y": 14.32,
+        "tr1y": 11.4,
         "tr3y": 57.95,
         "tr5y": 45.44,
         "tr10y": null,
@@ -11079,7 +11079,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 8.01,
-          "yr1": 12.31,
+          "yr1": 9.05,
           "yr3": 17.41,
           "yr5": 9.83,
           "yr10": 11.9,
@@ -11098,7 +11098,7 @@
       },
       "metrics": {
         "ytd": 8.01,
-        "tr1y": 12.31,
+        "tr1y": 9.05,
         "tr3y": 61.84,
         "tr5y": 59.84,
         "tr10y": 207.94,
@@ -11823,7 +11823,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 1.05,
-          "yr1": 1.63,
+          "yr1": 1.4,
           "yr3": 2.73,
           "yr5": null,
           "yr10": null,
@@ -11842,7 +11842,7 @@
       },
       "metrics": {
         "ytd": 1.05,
-        "tr1y": 1.63,
+        "tr1y": 1.4,
         "tr3y": 8.41,
         "tr5y": null,
         "tr10y": null,
@@ -11947,7 +11947,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -0.32,
-          "yr1": -0.21,
+          "yr1": -0.72,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -11966,7 +11966,7 @@
       },
       "metrics": {
         "ytd": -0.32,
-        "tr1y": -0.21,
+        "tr1y": -0.72,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -12195,7 +12195,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 8.71,
-          "yr1": 12.06,
+          "yr1": 8.67,
           "yr3": 18.36,
           "yr5": 10.64,
           "yr10": 14.04,
@@ -12214,7 +12214,7 @@
       },
       "metrics": {
         "ytd": 8.71,
-        "tr1y": 12.06,
+        "tr1y": 8.67,
         "tr3y": 65.82,
         "tr5y": 65.8,
         "tr10y": 272.09,
@@ -12443,7 +12443,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -0.37,
-          "yr1": 0.18,
+          "yr1": -0.87,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -12462,7 +12462,7 @@
       },
       "metrics": {
         "ytd": -0.37,
-        "tr1y": 0.18,
+        "tr1y": -0.87,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -12567,7 +12567,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 18.68,
-          "yr1": 25.3,
+          "yr1": 19.62,
           "yr3": 18.57,
           "yr5": 12.67,
           "yr10": 12.13,
@@ -12586,7 +12586,7 @@
       },
       "metrics": {
         "ytd": 18.68,
-        "tr1y": 25.3,
+        "tr1y": 19.62,
         "tr3y": 66.72,
         "tr5y": 81.6,
         "tr10y": 214.29,
@@ -13063,7 +13063,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 1.02,
-          "yr1": 2.72,
+          "yr1": 0.52,
           "yr3": 18.63,
           "yr5": 9.8,
           "yr10": 16.99,
@@ -13082,7 +13082,7 @@
       },
       "metrics": {
         "ytd": 1.02,
-        "tr1y": 2.72,
+        "tr1y": 0.52,
         "tr3y": 66.95,
         "tr5y": 59.56,
         "tr10y": 380.18,
@@ -13187,7 +13187,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 3.02,
-          "yr1": 3.71,
+          "yr1": 3.45,
           "yr3": 4.94,
           "yr5": 3.76,
           "yr10": null,
@@ -13206,7 +13206,7 @@
       },
       "metrics": {
         "ytd": 3.02,
-        "tr1y": 3.71,
+        "tr1y": 3.45,
         "tr3y": 15.56,
         "tr5y": 20.25,
         "tr10y": null,
@@ -13311,7 +13311,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -3.93,
-          "yr1": -4.86,
+          "yr1": -4.85,
           "yr3": null,
           "yr5": null,
           "yr10": null,
@@ -13326,11 +13326,11 @@
           "yr10": null,
           "sinceInception": null
         },
-        "derivedFrom": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
+        "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
         "ytd": -3.93,
-        "tr1y": -4.86,
+        "tr1y": -4.85,
         "tr3y": null,
         "tr5y": null,
         "tr10y": null,
@@ -13399,7 +13399,7 @@
         "stressReturnQqq": -22.84,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-11-30",
-        "returnsBasis": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
+        "returnsBasis": "official Vanguard YTD and 1-year returns",
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 44,
@@ -13807,7 +13807,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": -1.47,
-          "yr1": -0.15,
+          "yr1": -1.06,
           "yr3": 7.22,
           "yr5": 1.88,
           "yr10": 3.15,
@@ -13826,7 +13826,7 @@
       },
       "metrics": {
         "ytd": -1.47,
-        "tr1y": -0.15,
+        "tr1y": -1.06,
         "tr3y": 23.26,
         "tr5y": 9.79,
         "tr10y": 36.33,
@@ -13878,7 +13878,7 @@
         "vsSpy10y": -11.42,
         "beta1ySpy": 0.24,
         "corr1ySpy": 0.63,
-        "upCapture3ySpy": 42.62,
+        "upCapture3ySpy": 42.61,
         "downCapture3ySpy": 40.07,
         "relStrength3mSpy": 0.23,
         "stressReturnSpy": -0.57,
@@ -13931,7 +13931,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 9.33,
-          "yr1": 10.02,
+          "yr1": 8.76,
           "yr3": 16.31,
           "yr5": 5.71,
           "yr10": 10.54,
@@ -13950,7 +13950,7 @@
       },
       "metrics": {
         "ytd": 9.33,
-        "tr1y": 10.02,
+        "tr1y": 8.76,
         "tr3y": 57.35,
         "tr5y": 31.98,
         "tr10y": 172.46,
@@ -14055,7 +14055,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 7.06,
-          "yr1": 13.08,
+          "yr1": 9.91,
           "yr3": 16.05,
           "yr5": 8.41,
           "yr10": 8.97,
@@ -14074,7 +14074,7 @@
       },
       "metrics": {
         "ytd": 7.06,
-        "tr1y": 13.08,
+        "tr1y": 9.91,
         "tr3y": 56.28,
         "tr5y": 49.77,
         "tr10y": 136.08,
@@ -14179,7 +14179,7 @@
         "monthEnd": {
           "asOfDate": "Nov 30 2026",
           "ytd": 13.72,
-          "yr1": 19.37,
+          "yr1": 13.03,
           "yr3": 17.68,
           "yr5": 11.81,
           "yr10": 11.32,
@@ -14198,7 +14198,7 @@
       },
       "metrics": {
         "ytd": 13.72,
-        "tr1y": 19.37,
+        "tr1y": 13.03,
         "tr3y": 62.96,
         "tr5y": 74.76,
         "tr10y": 192.34,

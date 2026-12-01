@@ -74,7 +74,7 @@
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
       "ytd": 6.31,
-      "yr1": 6.15,
+      "yr1": 6.02,
       "yr3": null,
       "yr5": null,
       "yr10": null,
@@ -89,7 +89,7 @@
       "yr10": null,
       "sinceInception": null
     },
-    "derivedFrom": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
+    "derivedFrom": "official Vanguard YTD and 1-year returns"
   },
   "distributions": {
     "frequency": "Annually",
