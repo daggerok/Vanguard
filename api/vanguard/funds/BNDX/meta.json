@@ -36,18 +36,18 @@
     "net": 0.07
   },
   "nav": {
-    "display": "$47.62",
-    "value": 47.62,
-    "asOfDate": "Nov 27 2026"
+    "display": "$47.73",
+    "value": 47.73,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$47.61",
-    "value": 47.61,
-    "asOfDate": "Nov 27 2026"
+    "display": "$47.73",
+    "value": 47.73,
+    "asOfDate": "Nov 30 2026"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02
+    "display": "0.00%",
+    "value": 0
   },
   "aum": {
     "display": "$84.9B",
@@ -64,10 +64,10 @@
     "dividendYieldText": "2.91%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 3.79,
-    "secYieldText": "3.79%",
+    "secYield": 3.78,
+    "secYieldText": "3.78%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-11-25",
+    "secYieldAsOf": "2026-11-27",
     "unsubsidizedSecYield": null
   },
   "returns": {
@@ -75,9 +75,9 @@
       "asOfDate": "Nov 30 2026",
       "ytd": 1.13,
       "yr1": 0.81,
-      "yr3": 3.6,
-      "yr5": 0.3,
-      "yr10": 1.78,
+      "yr3": 3.16,
+      "yr5": 0.14,
+      "yr10": 1.77,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -1608,9 +1608,9 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3430,
-    "asOfDate": "2026-11-30",
+    "totalRows": 3431,
+    "asOfDate": "2026-12-01",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Nov 30 2026"
+    "asOf": "Dec 01 2026"
   }
 }
