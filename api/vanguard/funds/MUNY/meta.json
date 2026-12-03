@@ -36,27 +36,27 @@
     "net": 0.09
   },
   "nav": {
-    "display": "$99.66",
-    "value": 99.66,
-    "asOfDate": "Dec 01 2026"
+    "display": "$99.63",
+    "value": 99.63,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$99.39",
-    "value": 99.39,
-    "asOfDate": "Dec 01 2026"
+    "display": "$99.62",
+    "value": 99.62,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "-0.27%",
-    "value": -0.27
+    "display": "-0.01%",
+    "value": -0.01
   },
   "aum": {
-    "display": "$762.5M",
-    "value": 762500000,
-    "asOfDate": "Oct 31 2026",
+    "display": "$813.4M",
+    "value": 813400000,
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
-      "display": "$762.5M",
-      "value": 762500000
+      "display": "$813.4M",
+      "value": 813400000
     }
   },
   "yields": {
@@ -67,13 +67,13 @@
     "secYield": 3.93,
     "secYieldText": "3.93%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-11-30",
+    "secYieldAsOf": "2026-12-01",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 01 2026",
-      "ytd": -0.3,
+      "asOfDate": "Dec 02 2026",
+      "ytd": -0.33,
       "yr1": 0.36,
       "yr3": null,
       "yr5": null,
@@ -289,19 +289,19 @@
       "holdings/017.json"
     ],
     "pageSize": 250,
-    "totalRows": 4048,
-    "asOfDate": "2026-12-01",
+    "totalRows": 4051,
+    "asOfDate": "2026-12-02",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 01 2026"
+    "asOf": "Dec 02 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 392,
-    "asOfDate": "2026-12-02",
+    "totalRows": 393,
+    "asOfDate": "2026-12-03",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 02 2026"
+    "asOf": "Dec 03 2026"
   }
 }

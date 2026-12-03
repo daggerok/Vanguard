@@ -36,27 +36,27 @@
     "net": 0.06
   },
   "nav": {
-    "display": "$144.50",
-    "value": 144.5,
-    "asOfDate": "Dec 01 2026"
+    "display": "$144.60",
+    "value": 144.6,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$144.59",
-    "value": 144.59,
-    "asOfDate": "Dec 01 2026"
+    "display": "$144.72",
+    "value": 144.72,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06
+    "display": "0.08%",
+    "value": 0.08
   },
   "aum": {
-    "display": "$11.0B",
-    "value": 11000000000,
-    "asOfDate": "Oct 31 2026",
+    "display": "$10.7B",
+    "value": 10700000000,
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
-      "display": "$13.2B",
-      "value": 13200000000
+      "display": "$12.8B",
+      "value": 12800000000
     }
   },
   "yields": {
@@ -72,12 +72,12 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 01 2026",
-      "ytd": 1.54,
+      "asOfDate": "Dec 02 2026",
+      "ytd": 1.61,
       "yr1": 2.79,
-      "yr3": 12.41,
-      "yr5": 4.98,
-      "yr10": 7.36,
+      "yr3": 12.62,
+      "yr5": 5.19,
+      "yr10": 7.42,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -595,9 +595,9 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4479,
-    "asOfDate": "2026-12-02",
+    "totalRows": 4480,
+    "asOfDate": "2026-12-03",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 02 2026"
+    "asOf": "Dec 03 2026"
   }
 }

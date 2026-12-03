@@ -36,23 +36,23 @@
     "net": 0.1
   },
   "nav": {
-    "display": "$140.76",
-    "value": 140.76,
-    "asOfDate": "Dec 01 2026"
+    "display": "$141.50",
+    "value": 141.5,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$140.72",
-    "value": 140.72,
-    "asOfDate": "Dec 01 2026"
+    "display": "$141.75",
+    "value": 141.75,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03
+    "display": "0.18%",
+    "value": 0.18
   },
   "aum": {
     "display": "$1.0B",
     "value": 1000000000,
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
       "display": "$1.0B",
@@ -64,20 +64,20 @@
     "dividendYieldText": "1.02%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-10-31",
-    "secYield": 0.92,
-    "secYieldText": "0.92%",
+    "secYield": 0.95,
+    "secYieldText": "0.95%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-10-31",
+    "secYieldAsOf": "2026-11-30",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 01 2026",
-      "ytd": 16.67,
+      "asOfDate": "Dec 02 2026",
+      "ytd": 17.28,
       "yr1": 14.59,
-      "yr3": 13.95,
-      "yr5": 5.33,
-      "yr10": 9.71,
+      "yr3": 14,
+      "yr5": 5.69,
+      "yr10": 9.72,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -563,9 +563,9 @@
     ],
     "pageSize": 250,
     "totalRows": 357,
-    "asOfDate": "2026-12-01",
+    "asOfDate": "2026-12-02",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 01 2026"
+    "asOf": "Dec 02 2026"
   },
   "history": {
     "pages": [
@@ -576,9 +576,9 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4119,
-    "asOfDate": "2026-12-02",
+    "totalRows": 4120,
+    "asOfDate": "2026-12-03",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 02 2026"
+    "asOf": "Dec 03 2026"
   }
 }

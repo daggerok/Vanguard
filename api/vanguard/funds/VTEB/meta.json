@@ -36,27 +36,27 @@
     "net": 0.03
   },
   "nav": {
-    "display": "$48.46",
-    "value": 48.46,
-    "asOfDate": "Dec 01 2026"
+    "display": "$48.44",
+    "value": 48.44,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$48.29",
-    "value": 48.29,
-    "asOfDate": "Dec 01 2026"
+    "display": "$48.38",
+    "value": 48.38,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "-0.35%",
-    "value": -0.35
+    "display": "-0.12%",
+    "value": -0.12
   },
   "aum": {
-    "display": "$53.6B",
-    "value": 53600000000,
-    "asOfDate": "Oct 31 2026",
+    "display": "$53.7B",
+    "value": 53700000000,
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
-      "display": "$56.7B",
-      "value": 56700000000
+      "display": "$56.9B",
+      "value": 56900000000
     }
   },
   "yields": {
@@ -67,17 +67,17 @@
     "secYield": 4.01,
     "secYieldText": "4.01%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-11-30",
+    "secYieldAsOf": "2026-12-01",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 01 2026",
-      "ytd": -0.49,
+      "asOfDate": "Dec 02 2026",
+      "ytd": -0.53,
       "yr1": 0.15,
-      "yr3": 2.11,
+      "yr3": 2.15,
       "yr5": 0.4,
-      "yr10": 2.24,
+      "yr10": 2.26,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -1384,9 +1384,9 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2871,
-    "asOfDate": "2026-12-02",
+    "totalRows": 2872,
+    "asOfDate": "2026-12-03",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 02 2026"
+    "asOf": "Dec 03 2026"
   }
 }

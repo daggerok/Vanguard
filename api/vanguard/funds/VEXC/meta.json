@@ -36,27 +36,27 @@
     "net": 0.07
   },
   "nav": {
-    "display": "$89.91",
-    "value": 89.91,
-    "asOfDate": "Dec 01 2026"
+    "display": "$89.12",
+    "value": 89.12,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$90.20",
-    "value": 90.2,
-    "asOfDate": "Dec 01 2026"
+    "display": "$89.32",
+    "value": 89.32,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "0.32%",
-    "value": 0.32
+    "display": "0.22%",
+    "value": 0.22
   },
   "aum": {
-    "display": "$267.5M",
-    "value": 267500000,
-    "asOfDate": "Oct 31 2026",
+    "display": "$322.2M",
+    "value": 322200000,
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
-      "display": "$267.5M",
-      "value": 267500000
+      "display": "$322.2M",
+      "value": 322200000
     }
   },
   "yields": {
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 01 2026",
-      "ytd": 15.43,
+      "asOfDate": "Dec 02 2026",
+      "ytd": 14.41,
       "yr1": 17.7,
       "yr3": null,
       "yr5": null,
@@ -151,19 +151,19 @@
       "holdings/005.json"
     ],
     "pageSize": 250,
-    "totalRows": 1020,
-    "asOfDate": "2026-12-01",
+    "totalRows": 1021,
+    "asOfDate": "2026-12-02",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 01 2026"
+    "asOf": "Dec 02 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 300,
-    "asOfDate": "2026-12-02",
+    "totalRows": 301,
+    "asOfDate": "2026-12-03",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 02 2026"
+    "asOf": "Dec 03 2026"
   }
 }

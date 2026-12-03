@@ -36,23 +36,23 @@
     "net": 0.08
   },
   "nav": {
-    "display": "$71.84",
-    "value": 71.84,
-    "asOfDate": "Dec 01 2026"
+    "display": "$71.83",
+    "value": 71.83,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$71.96",
-    "value": 71.96,
-    "asOfDate": "Dec 01 2026"
+    "display": "$71.97",
+    "value": 71.97,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "0.17%",
-    "value": 0.17
+    "display": "0.19%",
+    "value": 0.19
   },
   "aum": {
     "display": "$16.0M",
     "value": 16000000,
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "source": "Vanguard workplace fundDetails API (ETF share class net assets)",
     "totalFundNetAssets": {
       "display": "$16.0M",
@@ -67,7 +67,7 @@
     "secYield": 5.86,
     "secYieldText": "5.86%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-11-30",
+    "secYieldAsOf": "2026-12-01",
     "unsubsidizedSecYield": null
   },
   "returns": {
@@ -176,9 +176,9 @@
     ],
     "pageSize": 250,
     "totalRows": 356,
-    "asOfDate": "2026-12-01",
+    "asOfDate": "2026-12-02",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 01 2026"
+    "asOf": "Dec 02 2026"
   },
   "history": {
     "pages": [
