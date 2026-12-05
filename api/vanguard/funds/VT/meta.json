@@ -36,18 +36,18 @@
     "net": 0.06
   },
   "nav": {
-    "display": "$152.68",
-    "value": 152.68,
-    "asOfDate": "Dec 03 2026"
+    "display": "$150.82",
+    "value": 150.82,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$152.70",
-    "value": 152.7,
-    "asOfDate": "Dec 03 2026"
+    "display": "$150.86",
+    "value": 150.86,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01
+    "display": "0.03%",
+    "value": 0.03
   },
   "aum": {
     "display": "$82.6B",
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 03 2026",
-      "ytd": 9.23,
+      "asOfDate": "Dec 04 2026",
+      "ytd": 7.9,
       "yr1": 9.05,
       "yr3": 17.3,
       "yr5": 9.93,

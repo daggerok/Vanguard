@@ -36,18 +36,18 @@
     "net": 0.1
   },
   "nav": {
-    "display": "$49.33",
-    "value": 49.33,
-    "asOfDate": "Dec 03 2026"
+    "display": "$49.36",
+    "value": 49.36,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$49.33",
-    "value": 49.33,
-    "asOfDate": "Dec 03 2026"
+    "display": "$49.38",
+    "value": 49.38,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0
+    "display": "0.04%",
+    "value": 0.04
   },
   "aum": {
     "display": "$10.1B",
@@ -64,16 +64,16 @@
     "dividendYieldText": "4.21%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 4.89,
-    "secYieldText": "4.89%",
+    "secYield": 4.9,
+    "secYieldText": "4.90%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-02",
+    "secYieldAsOf": "2026-12-03",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 03 2026",
-      "ytd": 2.98,
+      "asOfDate": "Dec 04 2026",
+      "ytd": 3.05,
       "yr1": 3.45,
       "yr3": 4.91,
       "yr5": 3.78,
