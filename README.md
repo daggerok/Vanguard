@@ -154,6 +154,10 @@ Every control is read from the environment under its plain name or as `VANGUARD_
 
 Filters take `min:max` with exactly one colon (an empty side is unbounded) and are combined with AND. Filter values are the standard `metrics`, `aumValue` and `terValue` of the freshly fetched fund, falling back to its last published metadata. A fund that fails the filters, fails to update, is not selected by `TICKERS`/`CATEGORY`, or falls outside the current `MAX_FETCHES` batch keeps its previously published data and catalog row. Invalid values fail the run before any request. The raw-download setting `STORE_RAW_DOWNLOADS` is not offered because the updater downloads no source files.
 
+The data commit of the workflow (and of `investments/scripts/update-data.sh`) is the shared `scripts/data-commit.ts`: a run whose values did not change commits nothing (our own `generatedAt`-like stamps are ignored, issuer dates such as `asOf` are data), every data commit is `chore(data): update data`, and 10 or more data commits in a row at the tip of `main` become one commit (`--force-with-lease`, the files stay the same and no other commit is rewritten; repository variable `SQUASH_AFTER`, `0` = never).
+
+The data schedule of the workflow: it starts every workday at 9:35 and 20:05 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (morning 9:30 to 19:59, evening 20:00 to 9:29): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs.
+
 ### Examples
 
 ```bash
