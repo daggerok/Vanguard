@@ -524,6 +524,11 @@ describe("pipeline", () => {
     // one request per updated fund feeds swing, dividends and benchmark; SPY and QQQ are read once more as the benchmarks
     expect(urls.filter((url) => /chart\/(SPY|QQQ)\?period1=0&.*includePrePost=false/.test(url)).map((url) => /chart\/(\w+)\?/.exec(url)![1]).sort()).toEqual(["QQQ", "SPY"]);
     expect(urls.filter((url) => /chart\/\w+\?period1=0&.*includePrePost=false/.test(url))).toHaveLength(4);
+    // ranges.json (shared price-ranges block) from the same request (the count above, no extra one)
+    const ranges = jsonOf(dir, "ranges.json");
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 2 }, ["VOO", "VTI"]]);
+    // the mock's 4 closes 100, 110, 115, 121 from 2024-12-31 to 2026-06-01: 6M starts 2025-12-01 (115, 121), 1Y on 2025-06-01 (110 on its first day), 2Y and longer null
+    expect(ranges.ranges.VOO).toEqual({ asOf: "2026-06-01", close: 121, since: "2024-12-31", low: [121, 121, 121, 115, 110, null, null, null, null], high: [121, 121, 121, 121, 121, null, null, null, null] });
     expect([typeof voo.metrics.athPrice, voo.metrics.athBasis]).toEqual(["number", expect.stringMatching(/^daily closes since \d{4}-\d{2}-\d{2}$/)]);
     expect(Object.keys(jsonOf(dir, "funds/VOO/meta.json"))).toEqual(Object.keys(assembleFund(inputsFor()).meta));
     const holdings = jsonOf(dir, "funds/VOO/holdings/001.json");
@@ -561,6 +566,7 @@ describe("pipeline", () => {
     // Yahoo float32 noise seen live: AAM SPDV 2024-11-12 came back as 31.544998 and 31.545001 a minute apart
     const { dir } = await runOffline({ TICKERS: "VOO" }, undefined, { adjclose: [100.005001, 110.004999, 115.005001, 121.004999] });
     backdate(dir);
+    expect(filesOf(dir)).toContain("ranges.json"); // its bytes and mtime are in the zero-diff check below
     const first = filesOf(dir).map((f) => textOf(dir, f));
     await runOffline({ TICKERS: "VOO" }, dir, { adjclose: [100.004998, 110.005002, 115.004999, 121.005002] });
     expect(filesOf(dir).map((f) => textOf(dir, f))).toEqual(first);
@@ -594,8 +600,10 @@ describe("pipeline 2", () => {
   test("a failed required source keeps the whole fund as published, and a run where every fund failed exits with an error", async () => {
     const { dir } = await runOffline({ TICKERS: "VOO" });
     backdate(dir);
+    const ranges = textOf(dir, "ranges.json");
     await expect(runOffline({ TICKERS: "VOO" }, dir, { failYahoo: true })).rejects.toThrow("every selected fund failed");
     expect(touched(dir)).toEqual([]);
+    expect(textOf(dir, "ranges.json")).toBe(ranges);
     expect(jsonOf(dir, "index.json").funds[0].ticker).toBe("VOO");
   });
 
