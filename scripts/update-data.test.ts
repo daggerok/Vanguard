@@ -529,6 +529,10 @@ describe("pipeline", () => {
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 2 }, ["VOO", "VTI"]]);
     // the mock's 4 closes 100, 110, 115, 121 from 2024-12-31 to 2026-06-01: 6M starts 2025-12-01 (115, 121), 1Y on 2025-06-01 (110 on its first day), 2Y and longer null
     expect(ranges.ranges.VOO).toEqual({ asOf: "2026-06-01", close: 121, since: "2024-12-31", low: [121, 121, 121, 115, 110, null, null, null, null], high: [121, 121, 121, 121, 121, null, null, null, null] });
+    const candles = jsonOf(dir, "candles.json");
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([["D", "W", "M", "Q", "Y"], { symbols: 2 }, ["VOO", "VTI"]]);
+    // the 4 mocked closes 100, 110, 115, 121 (2024-12-31, 2025-06-01, 2025-12-31, 2026-06-01, a Monday) are the three D candles and one bar per period: W and M hold only the current one, Q skips the empty 2026-01 quarter, Y has the three years, ath = the highest close before May and before June 2026 (115)
+    expect(candles.candles.VOO).toEqual({ asOf: "2026-06-01", close: 121, since: "2024-12-31", D: [["2025-06-01", 110, 110, 110], ["2025-12-31", 115, 115, 115], ["2026-06-01", 121, 121, 121]], W: [null, null, ["2026-06-01", 121, 121, 121]], M: [null, null, ["2026-06-01", 121, 121, 121]], Q: [["2025-10-01", 115, 115, 115], null, ["2026-04-01", 121, 121, 121]], Y: [["2024-01-01", 100, 100, 100], ["2025-01-01", 110, 115, 115], ["2026-01-01", 121, 121, 121]], ath: [[115, "2025-12-31"], [115, "2025-12-31"]] });
     expect([typeof voo.metrics.athPrice, voo.metrics.athBasis]).toEqual(["number", expect.stringMatching(/^daily closes since \d{4}-\d{2}-\d{2}$/)]);
     expect(Object.keys(jsonOf(dir, "funds/VOO/meta.json"))).toEqual(Object.keys(assembleFund(inputsFor()).meta));
     const holdings = jsonOf(dir, "funds/VOO/holdings/001.json");
@@ -566,7 +570,7 @@ describe("pipeline", () => {
     // Yahoo float32 noise seen live: AAM SPDV 2024-11-12 came back as 31.544998 and 31.545001 a minute apart
     const { dir } = await runOffline({ TICKERS: "VOO" }, undefined, { adjclose: [100.005001, 110.004999, 115.005001, 121.004999] });
     backdate(dir);
-    expect(filesOf(dir)).toContain("ranges.json"); // its bytes and mtime are in the zero-diff check below
+    expect(filesOf(dir)).toContain("candles.json"); expect(filesOf(dir)).toContain("ranges.json"); // their bytes and mtime are in the zero-diff check below
     const first = filesOf(dir).map((f) => textOf(dir, f));
     await runOffline({ TICKERS: "VOO" }, dir, { adjclose: [100.004998, 110.005002, 115.004999, 121.005002] });
     expect(filesOf(dir).map((f) => textOf(dir, f))).toEqual(first);
@@ -601,9 +605,11 @@ describe("pipeline 2", () => {
     const { dir } = await runOffline({ TICKERS: "VOO" });
     backdate(dir);
     const ranges = textOf(dir, "ranges.json");
+    const candles = textOf(dir, "candles.json");
     await expect(runOffline({ TICKERS: "VOO" }, dir, { failYahoo: true })).rejects.toThrow("every selected fund failed");
     expect(touched(dir)).toEqual([]);
     expect(textOf(dir, "ranges.json")).toBe(ranges);
+    expect(textOf(dir, "candles.json")).toBe(candles);
     expect(jsonOf(dir, "index.json").funds[0].ticker).toBe("VOO");
   });
 
