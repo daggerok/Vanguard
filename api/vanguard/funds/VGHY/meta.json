@@ -36,18 +36,18 @@
     "net": 0.22
   },
   "nav": {
-    "display": "$71.42",
-    "value": 71.42,
-    "asOfDate": "Dec 04 2026"
+    "display": "$71.34",
+    "value": 71.34,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$71.66",
-    "value": 71.66,
-    "asOfDate": "Dec 04 2026"
+    "display": "$71.48",
+    "value": 71.48,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.33%",
-    "value": 0.33
+    "display": "0.20%",
+    "value": 0.2
   },
   "aum": {
     "display": "$311.6M",
@@ -64,16 +64,16 @@
     "dividendYieldText": "6.51%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 7.34,
-    "secYieldText": "7.34%",
+    "secYield": 7.35,
+    "secYieldText": "7.35%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-03",
+    "secYieldAsOf": "2026-12-04",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 04 2026",
-      "ytd": 0.66,
+      "asOfDate": "Dec 07 2026",
+      "ytd": 0.55,
       "yr1": 1.53,
       "yr3": null,
       "yr5": null,
@@ -239,19 +239,19 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 651,
-    "asOfDate": "2026-12-04",
+    "totalRows": 659,
+    "asOfDate": "2026-12-07",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 04 2026"
+    "asOf": "Dec 07 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 313,
-    "asOfDate": "2026-12-07",
+    "totalRows": 314,
+    "asOfDate": "2026-12-08",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 07 2026"
+    "asOf": "Dec 08 2026"
   }
 }

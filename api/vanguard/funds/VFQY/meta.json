@@ -36,18 +36,18 @@
     "net": 0.13
   },
   "nav": {
-    "display": "$174.94",
-    "value": 174.94,
-    "asOfDate": "Dec 04 2026"
+    "display": "$172.43",
+    "value": 172.43,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$175.03",
-    "value": 175.03,
-    "asOfDate": "Dec 04 2026"
+    "display": "$172.36",
+    "value": 172.36,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05
+    "display": "-0.04%",
+    "value": -0.04
   },
   "aum": {
     "display": "$513.1M",
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 04 2026",
-      "ytd": 14.85,
+      "asOfDate": "Dec 07 2026",
+      "ytd": 13.21,
       "yr1": 14.88,
       "yr3": 14.25,
       "yr5": 8.09,
@@ -419,9 +419,9 @@
     ],
     "pageSize": 250,
     "totalRows": 467,
-    "asOfDate": "2026-12-04",
+    "asOfDate": "2026-12-07",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 04 2026"
+    "asOf": "Dec 07 2026"
   },
   "history": {
     "pages": [
