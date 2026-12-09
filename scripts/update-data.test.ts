@@ -725,14 +725,15 @@ describe("pipeline 4", () => {
     expect(filesOf(dir).map((f) => [f, textOf(dir, f)])).toEqual(first);
     expect(touched(dir)).toEqual([]);
     expect(jsonOf(dir, "funds/VOO/meta.json").history.totalRows).toBe(5);
-    // a window that does not overlap the published history keeps the fund as published (the chart counts as failed)
-    await expect(runOffline({ TICKERS: "VOO", HISTORY_RANGE: "1y" }, dir, { chartDays: 2, adjclose: [50, 60] })).rejects.toThrow("every selected fund failed");
+    // a window that does not join the published history keeps the history as published and the fund is not failed (joinWindowedChart, 2026-12-09)
+    await runOffline({ TICKERS: "VOO", HISTORY_RANGE: "1y" }, dir, { chartDays: 2, adjclose: [50, 60] });
     expect(touched(dir)).toEqual([]);
     // a truncated default-range (max) answer never shrinks the history either: one that joins the published days keeps them all,
-    // one that does not join keeps the fund as published
+    // one that does not join keeps the published history (the fund is no longer failed)
     await runOffline({ TICKERS: "VOO" }, dir, { chartDays: 2 });
     expect(filesOf(dir).map((f) => [f, textOf(dir, f)])).toEqual(first);
-    await expect(runOffline({ TICKERS: "VOO" }, dir, { chartDays: 2, adjclose: [50, 60] })).rejects.toThrow("every selected fund failed");
+    await runOffline({ TICKERS: "VOO" }, dir, { chartDays: 2, adjclose: [50, 60] });
+    expect(touched(dir)).toEqual([]);
     expect(jsonOf(dir, "funds/VOO/meta.json").history.totalRows).toBe(5);
   });
 
@@ -781,6 +782,60 @@ describe("pipeline 4", () => {
     lines = [];
     await runOffline({ TICKERS: "BND" }, dir, { lines });
     expect(news(lines)).toEqual(["NEW FUNDS: BND"]);
+  });
+
+  test("a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund", async () => {
+    const { dir } = await runOffline({ TICKERS: "VOO" });
+    const history = () => filesOf(dir).filter((f) => f.startsWith("funds/VOO/history/")).map((f) => [f, textOf(dir, f)]);
+    const published = history();
+    const meta = textOf(dir, "funds/VOO/meta.json");
+    const epoch = (iso: string) => Date.parse(`${iso}T00:00:00Z`) / 1000;
+    // the default chart: 2024-12-31 100, 2025-06-01 110, 2025-12-31 115, 2026-06-01 121 (the last published day)
+    const chart = (days: string[]) => {
+      const close = days.map((day) => ({ "2025-12-31": 115, "2026-06-01": 121 } as Record<string, number>)[day] ?? 122);
+      return Response.json({ chart: { result: [{ meta: { dataGranularity: "1d" }, timestamp: days.map(epoch), indicators: { quote: [{ open: close, high: close, low: close, close, volume: close }], adjclose: [{ adjclose: close }] }, events: { dividends: { [epoch("2026-03-27")]: { amount: 1.8, date: epoch("2026-03-27") } } } }] } });
+    };
+    let retry: string[] | null = null;
+    const chartUrls: string[] = [];
+    const feed = mockFeed();
+    const once = async () => {
+      globalThis.fetch = (async (input: any) => {
+        const url = String(input?.url ?? input);
+        if (url.includes("fundDetails")) return new Response((await (await feed.fetchMock(input)).text()).replace("922908769", "922908363"));
+        if (!url.includes("finance.yahoo.com/v8/finance/chart/VOO?") || url.includes("includePrePost=false")) return feed.fetchMock(input);
+        chartUrls.push(url);
+        return chart(url.includes("period1=0&") ? ["2026-06-14"] : retry ?? ["2026-06-14"]);
+      }) as typeof fetch;
+      console.log = () => {};
+      try {
+        await run(readConfig(resolveControls(file(), { REQUEST_SLEEP: "0", MAX_RETRIES: "1", TICKERS: "VOO" })), pathToFileURL(`${dir}/`));
+      } finally {
+        console.log = realConsole.log;
+        globalThis.fetch = realFetch;
+      }
+    };
+    const warned: string[] = [];
+    console.warn = (...args: unknown[]) => { warned.push(args.join(" ")); };
+    try {
+      // no overlap twice (Yahoo serves one bar of Jun 14): the history stays byte for byte, the new CUSIP is published, not failed
+      await once();
+      expect(history()).toEqual(published);
+      expect(textOf(dir, "funds/VOO/meta.json")).not.toBe(meta);
+      expect(textOf(dir, "funds/VOO/meta.json")).toContain("922908363");
+      expect(chartUrls.some((url) => url.includes(`period1=${epoch("2026-05-22")}&`))).toBe(true); // Jun 1 minus 10 days
+      expect(warned.filter((line) => line.startsWith("[ chart    ] VOO:"))).toHaveLength(1);
+      expect(warned[warned.length - 1]).toContain("kept the published history");
+      expect(process.exitCode ?? 0).toBe(0);
+
+      // the request from May 22 overlaps the published days: joined, the history grows
+      retry = ["2025-12-31", "2026-06-01", "2026-06-14"];
+      await once();
+      expect(jsonOf(dir, "funds/VOO/meta.json").history.totalRows).toBe(6);
+      expect(warned[warned.length - 1]).toContain("joined it");
+      expect(process.exitCode ?? 0).toBe(0);
+    } finally {
+      console.warn = realConsole.warn;
+    }
   });
 });
 
