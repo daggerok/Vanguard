@@ -133,7 +133,7 @@ describe("controls", () => {
   });
 
   test("SEC_UA defaults to the daggerok contact (never example.com) and a protected value wins", () => {
-    expect(file().SEC_UA).toBe("daggerok ETF feed daggerok@gmail.com");
+    expect(file().SEC_UA).toBe("");
     expect(DEFAULT_SEC_UA).toBe(file().SEC_UA);
     expect(read("scripts/update-data.ts")).not.toMatch(/example\.com|admin@daggerok/);
     expect(resolveControls(file(), { SEC_UA: "adv" }, { SEC_UA: "in" }, { SEC_UA: "protected" }).SEC_UA).toBe("protected");

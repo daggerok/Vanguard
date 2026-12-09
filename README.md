@@ -43,7 +43,7 @@ bun scripts/update-data.ts
 
 Run `bun scripts/update-data.ts -h` (or `--help`) to print every control with its default and usage examples.
 
-Defaults live in `scripts/update-data.config.json` (every control as a string). The **Update Vanguard ETF data** GitHub Actions workflow and the command line use the same `resolveControls` function from `scripts/update-data.ts`. Precedence: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable/environment. A blank workflow input inherits the file value, and scheduled runs use the file defaults as-is. Controls without an individual workflow input are set through the `advanced` JSON object, e.g. `{"AUM": "10B:", "HISTORY_RANGE": "5y"}`. All supplied filters use **AND** logic.
+Defaults live in `scripts/update-data.config.json` (every control as a string). The **Update Vanguard ETF data** GitHub Actions workflow and the command line use the same `resolveControls` function from `scripts/update-data.ts`. Precedence: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). A blank workflow input inherits the file value, and scheduled runs use the file defaults as-is. Controls without an individual workflow input are set through the `advanced` JSON object, e.g. `{"AUM": "10B:", "HISTORY_RANGE": "5y"}`. All supplied filters use **AND** logic.
 
 ### Data sources
 
@@ -138,7 +138,7 @@ Every control is read from the environment under its plain name or as `VANGUARD_
 | `HISTORY_PAGE_SIZE` | `1000` | Rows in each generated daily-history JSON page (integer >= 1). |
 | `MAX_RETRIES` | `2` | Retries after the initial request of every source (integer 1-5, anything else is an error). Network errors, timeouts (45 s) and HTTP 408/425/429/5xx are retried, with exponential backoff. |
 | `HISTORY_RANGE` | `max` | `max` or `Ny` (e.g. `5y`): limits the Yahoo request window; the older published history and distributions are kept (rescaled by the overlapping days), and a window that does not join them keeps the fund as published. |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | User-Agent sent to SEC EDGAR and Vanguard endpoints; redacted in the config log. In Actions the protected `SEC_UA` repository variable wins when nonblank. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `SKIP_YAHOO` | `false` | Do not request Yahoo Finance; previously published history rows and distributions are kept (`true`/`false`). |
 | `EDGAR_FALLBACK` | `true` | Use SEC N-PORT-P holdings when the Vanguard feed has none (`true`/`false`). A filing is used only when it names the fund's own series and its report period is strictly newer than the holdings already published for the fund (an unknown published date keeps them). |
 | `VERBOSE` | `false` | Print per-fund retry and fallback notices (`true`/`false`). |
