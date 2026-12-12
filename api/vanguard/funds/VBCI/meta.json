@@ -36,18 +36,18 @@
     "net": 0.08
   },
   "nav": {
-    "display": "$71.87",
-    "value": 71.87,
-    "asOfDate": "Dec 07 2026"
+    "display": "$72.22",
+    "value": 72.22,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$72.01",
-    "value": 72.01,
-    "asOfDate": "Dec 07 2026"
+    "display": "$72.30",
+    "value": 72.3,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "0.20%",
-    "value": 0.2
+    "display": "0.10%",
+    "value": 0.1
   },
   "aum": {
     "display": "$17.4M",
@@ -64,10 +64,10 @@
     "dividendYieldText": "—",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": null,
-    "secYield": 5.98,
-    "secYieldText": "5.98%",
+    "secYield": 5.97,
+    "secYieldText": "5.97%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-04",
+    "secYieldAsOf": "2026-12-09",
     "unsubsidizedSecYield": null
   },
   "returns": {
@@ -104,6 +104,15 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "Monthly",
+        "2026-12-01",
+        "—",
+        "—",
+        "0.331",
+        "—",
+        "—"
+      ],
       [
         "Monthly",
         "2026-11-02",
@@ -175,19 +184,19 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 376,
-    "asOfDate": "2026-12-07",
+    "totalRows": 377,
+    "asOfDate": "2026-12-10",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 07 2026"
+    "asOf": "Dec 10 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 182,
-    "asOfDate": "2026-12-08",
+    "totalRows": 185,
+    "asOfDate": "2026-12-11",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 08 2026"
+    "asOf": "Dec 11 2026"
   }
 }

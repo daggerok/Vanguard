@@ -36,18 +36,18 @@
     "net": 0.03
   },
   "nav": {
-    "display": "$73.32",
-    "value": 73.32,
-    "asOfDate": "Dec 07 2026"
+    "display": "$73.65",
+    "value": 73.65,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$73.32",
-    "value": 73.32,
-    "asOfDate": "Dec 07 2026"
+    "display": "$73.64",
+    "value": 73.64,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0
+    "display": "-0.01%",
+    "value": -0.01
   },
   "aum": {
     "display": "$1.6B",
@@ -72,11 +72,11 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 07 2026",
-      "ytd": -1.04,
+      "asOfDate": "Dec 10 2026",
+      "ytd": -0.6,
       "yr1": -1.17,
-      "yr3": 3.69,
-      "yr5": -0.18,
+      "yr3": 4.03,
+      "yr5": 0.01,
       "yr10": null,
       "sinceInception": null
     },
@@ -104,6 +104,15 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "Monthly",
+        "2026-12-01",
+        "—",
+        "—",
+        "0.325",
+        "—",
+        "—"
+      ],
       [
         "Monthly",
         "2026-11-02",
@@ -1103,10 +1112,10 @@
       "holdings/021.json"
     ],
     "pageSize": 250,
-    "totalRows": 5239,
-    "asOfDate": "2026-12-07",
+    "totalRows": 5240,
+    "asOfDate": "2026-12-10",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 07 2026"
+    "asOf": "Dec 10 2026"
   },
   "history": {
     "pages": [
@@ -1115,9 +1124,9 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2314,
-    "asOfDate": "2026-12-08",
+    "totalRows": 2317,
+    "asOfDate": "2026-12-11",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 08 2026"
+    "asOf": "Dec 11 2026"
   }
 }
