@@ -38,12 +38,12 @@
   "nav": {
     "display": "$72.46",
     "value": 72.46,
-    "asOfDate": "Dec 10 2026"
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
     "display": "$72.52",
     "value": 72.52,
-    "asOfDate": "Dec 10 2026"
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
     "display": "0.08%",
@@ -64,10 +64,10 @@
     "dividendYieldText": "—",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": null,
-    "secYield": 5.92,
-    "secYieldText": "5.92%",
+    "secYield": 5.91,
+    "secYieldText": "5.91%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-09",
+    "secYieldAsOf": "2026-12-10",
     "unsubsidizedSecYield": null
   },
   "returns": {

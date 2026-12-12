@@ -36,18 +36,18 @@
     "net": 0.08
   },
   "nav": {
-    "display": "$73.64",
-    "value": 73.64,
-    "asOfDate": "Dec 10 2026"
+    "display": "$73.66",
+    "value": 73.66,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$73.70",
-    "value": 73.7,
-    "asOfDate": "Dec 10 2026"
+    "display": "$73.72",
+    "value": 73.72,
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07
+    "display": "0.08%",
+    "value": 0.08
   },
   "aum": {
     "display": "$100.5M",
@@ -67,7 +67,7 @@
     "secYield": 5.47,
     "secYieldText": "5.47%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-09",
+    "secYieldAsOf": "2026-12-10",
     "unsubsidizedSecYield": null
   },
   "returns": {

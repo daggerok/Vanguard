@@ -36,14 +36,14 @@
     "net": 0.03
   },
   "nav": {
-    "display": "$78.56",
-    "value": 78.56,
-    "asOfDate": "Dec 10 2026"
+    "display": "$78.23",
+    "value": 78.23,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$78.55",
-    "value": 78.55,
-    "asOfDate": "Dec 10 2026"
+    "display": "$78.22",
+    "value": 78.22,
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
     "display": "-0.01%",
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10 2026",
-      "ytd": 9.47,
+      "asOfDate": "Dec 11 2026",
+      "ytd": 9.01,
       "yr1": 11.78,
       "yr3": 13.65,
       "yr5": 6.14,

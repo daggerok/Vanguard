@@ -36,14 +36,14 @@
     "net": 0.03
   },
   "nav": {
-    "display": "$76.65",
-    "value": 76.65,
-    "asOfDate": "Dec 10 2026"
+    "display": "$76.69",
+    "value": 76.69,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$76.66",
-    "value": 76.66,
-    "asOfDate": "Dec 10 2026"
+    "display": "$76.70",
+    "value": 76.7,
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
     "display": "0.01%",
@@ -67,13 +67,13 @@
     "secYield": 4.99,
     "secYieldText": "4.99%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-09",
+    "secYieldAsOf": "2026-12-10",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10 2026",
-      "ytd": 1.02,
+      "asOfDate": "Dec 11 2026",
+      "ytd": 1.07,
       "yr1": 1.14,
       "yr3": 4.08,
       "yr5": 1.97,
