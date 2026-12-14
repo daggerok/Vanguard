@@ -446,19 +446,19 @@
       "holdings/030.json"
     ],
     "pageSize": 250,
-    "totalRows": 7383,
-    "asOfDate": "2026-12-10",
+    "totalRows": 7442,
+    "asOfDate": "2026-12-11",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 10 2026"
+    "asOf": "Dec 11 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 732,
-    "asOfDate": "2026-12-11",
+    "totalRows": 733,
+    "asOfDate": "2026-12-14",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 11 2026"
+    "asOf": "Dec 14 2026"
   }
 }
