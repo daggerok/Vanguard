@@ -586,10 +586,10 @@ describe("pipeline 2", () => {
     const lines: string[] = [];
     const { dir } = await runOffline({ TICKERS: "VOO VTI" }, undefined, { lines });
     const all = lines.flatMap((line) => line.split("\n"));
-    expect(all.filter((line) => line.startsWith("[ catalog  ] "))).toHaveLength(1);
+    expect(all.filter((line) => line.startsWith("[ catalog   ] "))).toHaveLength(1);
     expect(all.some((line) => line === "")).toBe(false);
-    expect(all.at(-2)).toMatch(/^\[ done {5}\] 2 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
-    expect(all.at(-1)).toBe("[ done     ] counts: 2 funds / 2 holdings rows / 10 history rows");
+    expect(all.at(-2)).toMatch(/^\[ done {6}\] 2 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
+    expect(all.at(-1)).toBe("[ done      ] counts: 2 funds / 2 holdings rows / 10 history rows");
     lines.length = 0;
     await runOffline({ TICKERS: "VOO VTI" }, dir, { lines });
     expect(lines.at(-2)).toMatch(/ 2 funds: 0 updated, 2 unchanged, 0 kept, 0 skipped, 0 failed in /);
@@ -823,7 +823,7 @@ describe("pipeline 4", () => {
       expect(textOf(dir, "funds/VOO/meta.json")).not.toBe(meta);
       expect(textOf(dir, "funds/VOO/meta.json")).toContain("922908363");
       expect(chartUrls.some((url) => url.includes(`period1=${epoch("2026-05-22")}&`))).toBe(true); // Jun 1 minus 10 days
-      expect(warned.filter((line) => line.startsWith("[ chart    ] VOO:"))).toHaveLength(1);
+      expect(warned.filter((line) => line.startsWith("[ chart     ] VOO:"))).toHaveLength(1);
       expect(warned[warned.length - 1]).toContain("kept the published history");
       expect(process.exitCode ?? 0).toBe(0);
 
