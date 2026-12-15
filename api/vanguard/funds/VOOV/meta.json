@@ -36,18 +36,18 @@
     "net": 0.07
   },
   "nav": {
-    "display": "$222.33",
-    "value": 222.33,
-    "asOfDate": "Dec 11 2026"
+    "display": "$220.43",
+    "value": 220.43,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$222.21",
-    "value": 222.21,
-    "asOfDate": "Dec 11 2026"
+    "display": "$220.46",
+    "value": 220.46,
+    "asOfDate": "Dec 14 2026"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05
+    "display": "0.01%",
+    "value": 0.01
   },
   "aum": {
     "display": "$7.0B",
@@ -60,10 +60,10 @@
     }
   },
   "yields": {
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
+    "dividendYield": 1.71,
+    "dividendYieldText": "1.71%",
     "dividendYieldKind": "Vanguard published distribution yield",
-    "dividendYieldAsOf": "2026-10-31",
+    "dividendYieldAsOf": "2026-11-30",
     "secYield": 1.64,
     "secYieldText": "1.64%",
     "secYieldKind": "official 30-day SEC yield",
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 11 2026",
-      "ytd": 9.95,
+      "asOfDate": "Dec 14 2026",
+      "ytd": 9.01,
       "yr1": 14.12,
       "yr3": 11.78,
       "yr5": 10.56,
@@ -688,10 +688,10 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 450,
-    "asOfDate": "2026-10-31",
+    "totalRows": 448,
+    "asOfDate": "2026-11-30",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Oct 31 2026"
+    "asOf": "Nov 30 2026"
   },
   "history": {
     "pages": [
