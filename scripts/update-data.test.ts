@@ -12,6 +12,7 @@ import {
   parseNportFiling, parseRange, parseSecCompanyNames, parseSecFundTickers, parseVanguardHoldingDetails, parseVanguardOfficialHistory, passesMetricFilters,
   passesStaticFilters, withYieldBasis, paymentsPerYear, previousValues, readConfig, resolveControls, run, runtimeControls, selectBatch,
   standardHoldingHeaders, standardHoldingRow, summary, toIsoDate, yahooChartUrl, ytdFromRows, holdingsGuard, withRange52w, withSwing, withDividends, withBenchmark,
+  cliFlags, CLI_FLAGS_HELP,
 } from "./update-data";
 
 // ---------------------------------------------------------------------------
@@ -114,7 +115,9 @@ describe("controls", () => {
     expect(() => resolveControls({}, "x")).toThrow();
     expect(() => readConfig(resolveControls(file(), { MAX_RETRIES: 9 }))).toThrow("MAX_RETRIES");
   });
+});
 
+describe("controls 3", () => {
   test("config file: keys equal CONTROL_NAMES and --help, values are strings, the scheduled path equals the defaults", async () => {
     expect(Object.keys(file()).sort()).toEqual([...CONTROL_NAMES].sort());
     for (const value of Object.values(file())) expect(typeof value).toBe("string");
@@ -138,6 +141,7 @@ describe("controls", () => {
     expect(read("scripts/update-data.ts")).not.toMatch(/example\.com|admin@daggerok/);
     expect(resolveControls(file(), { SEC_UA: "adv" }, { SEC_UA: "in" }, { SEC_UA: "protected" }).SEC_UA).toBe("protected");
   });
+  test("cli flags set their env vars", () => { expect(cliFlags(["-l", "3", "-p", "2"]).env).toEqual({ MAX_FETCHES: "3", CONCURRENCY: "2" }); expect(CLI_FLAGS_HELP).toContain("--limit"); expect(CLI_FLAGS_HELP).toContain("for tests"); });
 });
 
 describe("controls 2", () => {
