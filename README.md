@@ -163,6 +163,7 @@ The data schedule of the workflow: it starts every workday at 8:20, 10:10, 12:22
 ### Examples
 
 ```bash
+./scripts/update-data.ts -l 3   # for tests: 3 funds, same as MAX_FETCHES=3
 TICKERS="VTI VOO BND VUG" bun scripts/update-data.ts
 CONCURRENCY=2 REQUEST_SLEEP=1 bun scripts/update-data.ts
 VERBOSE=true TICKERS=VOO bun scripts/update-data.ts
