@@ -60,10 +60,10 @@
     }
   },
   "yields": {
-    "dividendYield": 1.02,
-    "dividendYieldText": "1.02%",
+    "dividendYield": 1.03,
+    "dividendYieldText": "1.03%",
     "dividendYieldKind": "Vanguard published distribution yield",
-    "dividendYieldAsOf": "2026-10-31",
+    "dividendYieldAsOf": "2026-11-30",
     "secYield": 0.95,
     "secYieldText": "0.95%",
     "secYieldKind": "official 30-day SEC yield",
@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 11 2026",
-      "ytd": 13.4,
+      "asOfDate": "Dec 14 2026",
+      "ytd": 12.36,
       "yr1": 14.59,
       "yr3": 9.66,
       "yr5": 4.68,

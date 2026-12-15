@@ -72,8 +72,8 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 11 2026",
-      "ytd": -0.35,
+      "asOfDate": "Dec 14 2026",
+      "ytd": 0.43,
       "yr1": -1.59,
       "yr3": 12.27,
       "yr5": 6.89,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:05:21.138Z",
+  "generatedAt": "2026-12-15T07:11:53.790Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -289,8 +289,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.06,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.21,
           "yr1": -0.62,
           "yr3": 2.97,
           "yr5": -0.07,
@@ -309,7 +309,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.06,
+        "ytd": 0.21,
         "tr1y": -0.62,
         "tr3y": 9.18,
         "tr5y": -0.35,
@@ -380,7 +380,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 16189,
       "history": 4989
@@ -537,8 +537,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 0.94,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 1.18,
           "yr1": -0.02,
           "yr3": 3.1,
           "yr5": 0.2,
@@ -557,7 +557,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 0.94,
+        "ytd": 1.18,
         "tr1y": -0.02,
         "tr3y": 9.58,
         "tr5y": 1,
@@ -628,7 +628,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 4,
       "history": 2109
@@ -661,8 +661,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 1.87,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 2.1,
           "yr1": 0.81,
           "yr3": 3.16,
           "yr5": 0.43,
@@ -681,7 +681,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 1.87,
+        "ytd": 2.1,
         "tr1y": 0.81,
         "tr3y": 9.77,
         "tr5y": 2.14,
@@ -752,7 +752,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 8772,
       "history": 3440
@@ -1157,8 +1157,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 10.25,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 9.61,
           "yr1": 10.42,
           "yr3": 10.96,
           "yr5": 6.17,
@@ -1177,7 +1177,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 10.25,
+        "ytd": 9.61,
         "tr1y": 10.42,
         "tr3y": 36.62,
         "tr5y": 34.92,
@@ -1186,8 +1186,8 @@
         "cagr5y": 6.17,
         "cagr10y": 9.78,
         "siAnn": null,
-        "dividendYield": 0.82,
-        "dividendYieldText": "0.82%",
+        "dividendYield": 0.84,
+        "dividendYieldText": "0.84%",
         "dividendYieldBasis": "official-other",
         "secYield": 0.76,
         "secYieldText": "0.76%",
@@ -1248,7 +1248,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 256,
       "history": 4127
@@ -1281,8 +1281,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 8.12,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 7.18,
           "yr1": 10.81,
           "yr3": 9.65,
           "yr5": 6.62,
@@ -1301,7 +1301,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 8.12,
+        "ytd": 7.18,
         "tr1y": 10.81,
         "tr3y": 31.85,
         "tr5y": 37.8,
@@ -1372,7 +1372,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 408,
       "history": 4127
@@ -1653,8 +1653,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -3.31,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -4.61,
           "yr1": 0.88,
           "yr3": 15.77,
           "yr5": 9.58,
@@ -1673,7 +1673,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -3.31,
+        "ytd": -4.61,
         "tr1y": 0.88,
         "tr3y": 55.16,
         "tr5y": 57.97,
@@ -1744,7 +1744,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 58,
       "history": 4807
@@ -1777,8 +1777,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 16.31,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 15.24,
           "yr1": 19.95,
           "yr3": 16.2,
           "yr5": 11.53,
@@ -1797,7 +1797,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 16.31,
+        "ytd": 15.24,
         "tr1y": 19.95,
         "tr3y": 56.9,
         "tr5y": 72.57,
@@ -1868,7 +1868,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 124,
       "history": 4807
@@ -2025,8 +2025,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 6.14,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 4.33,
           "yr1": 12.63,
           "yr3": 6.07,
           "yr5": 4.21,
@@ -2045,7 +2045,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 6.14,
+        "ytd": 4.33,
         "tr1y": 12.63,
         "tr3y": 19.32,
         "tr5y": 22.87,
@@ -2116,7 +2116,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 114,
       "history": 5791
@@ -2149,8 +2149,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 9.16,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 8.24,
           "yr1": 12.48,
           "yr3": 10.72,
           "yr5": 6.36,
@@ -2169,7 +2169,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 9.16,
+        "ytd": 8.24,
         "tr1y": 12.48,
         "tr3y": 35.72,
         "tr5y": 36.08,
@@ -2240,7 +2240,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1315,
       "history": 5791
@@ -2309,18 +2309,18 @@
         "secYieldText": "4.77%",
         "week52Low": 75,
         "week52High": 75.69,
-        "range52w": 52.9,
-        "range52wClose": 75.365,
+        "range52w": 53.62,
+        "range52wClose": 75.37,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -0.43,
+        "pctFrom52wHigh": -0.42,
         "athPrice": 75.69,
         "athDate": "2026-08-27",
         "athBasis": "daily closes since 2026-03-26",
-        "pctFromAth": -0.43,
+        "pctFromAth": -0.42,
         "volatility1y": null,
-        "sigmaFromMean60d": -0.4,
+        "sigmaFromMean60d": -0.34,
         "high60d": 75.56,
         "low60d": 75.2,
         "dividendRate": 1.812,
@@ -2348,7 +2348,7 @@
         "corr1ySpy": null,
         "upCapture3ySpy": null,
         "downCapture3ySpy": null,
-        "relStrength3mSpy": 7.83,
+        "relStrength3mSpy": 7.84,
         "stressReturnSpy": 0.49,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
         "vsQqq1y": null,
@@ -2433,18 +2433,18 @@
         "secYieldText": "5.22%",
         "week52Low": 74.67,
         "week52High": 75.7,
-        "range52w": 17.96,
-        "range52wClose": 74.855,
+        "range52w": 18.45,
+        "range52wClose": 74.86,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -1.12,
+        "pctFrom52wHigh": -1.11,
         "athPrice": 75.7,
         "athDate": "2026-05-29",
         "athBasis": "daily closes since 2026-03-26",
-        "pctFromAth": -1.12,
+        "pctFromAth": -1.11,
         "volatility1y": null,
-        "sigmaFromMean60d": -0.49,
+        "sigmaFromMean60d": -0.45,
         "high60d": 75.21,
         "low60d": 74.67,
         "dividendRate": 1.786,
@@ -2472,7 +2472,7 @@
         "corr1ySpy": null,
         "upCapture3ySpy": null,
         "downCapture3ySpy": null,
-        "relStrength3mSpy": 7.68,
+        "relStrength3mSpy": 7.69,
         "stressReturnSpy": 0.62,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
         "vsQqq1y": null,
@@ -2483,7 +2483,7 @@
         "corr1yQqq": null,
         "upCapture3yQqq": null,
         "downCapture3yQqq": null,
-        "relStrength3mQqq": 10.09,
+        "relStrength3mQqq": 10.1,
         "stressReturnQqq": 0.62,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
@@ -2557,8 +2557,8 @@
         "secYieldText": "5.41%",
         "week52Low": 73.86,
         "week52High": 75.89,
-        "range52w": 17.99,
-        "range52wClose": 74.2251,
+        "range52w": 18.23,
+        "range52wClose": 74.23,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
@@ -2568,7 +2568,7 @@
         "athBasis": "daily closes since 2026-03-26",
         "pctFromAth": -2.19,
         "volatility1y": null,
-        "sigmaFromMean60d": 0.04,
+        "sigmaFromMean60d": 0.07,
         "high60d": 74.6,
         "low60d": 73.86,
         "dividendRate": 1.95,
@@ -2681,18 +2681,18 @@
         "secYieldText": "5.47%",
         "week52Low": 73.09,
         "week52High": 76.02,
-        "range52w": 24.4,
-        "range52wClose": 73.8048,
+        "range52w": 24.23,
+        "range52wClose": 73.8,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -2.91,
+        "pctFrom52wHigh": -2.92,
         "athPrice": 76.02,
         "athDate": "2026-04-17",
         "athBasis": "daily closes since 2026-03-26",
-        "pctFromAth": -2.91,
+        "pctFromAth": -2.92,
         "volatility1y": null,
-        "sigmaFromMean60d": 0.55,
+        "sigmaFromMean60d": 0.53,
         "high60d": 74.18,
         "low60d": 73.09,
         "dividendRate": 1.965,
@@ -2731,7 +2731,7 @@
         "corr1yQqq": null,
         "upCapture3yQqq": null,
         "downCapture3yQqq": null,
-        "relStrength3mQqq": 10.29,
+        "relStrength3mQqq": 10.28,
         "stressReturnQqq": 1.15,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
@@ -2929,8 +2929,8 @@
         "secYieldText": "5.69%",
         "week52Low": 72.15,
         "week52High": 76.4,
-        "range52w": 23.88,
-        "range52wClose": 73.165,
+        "range52w": 24,
+        "range52wClose": 73.17,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
@@ -2940,7 +2940,7 @@
         "athBasis": "daily closes since 2026-03-26",
         "pctFromAth": -4.23,
         "volatility1y": null,
-        "sigmaFromMean60d": 0.8,
+        "sigmaFromMean60d": 0.81,
         "high60d": 73.6,
         "low60d": 72.15,
         "dividendRate": 2.108,
@@ -2979,7 +2979,7 @@
         "corr1yQqq": null,
         "upCapture3yQqq": null,
         "downCapture3yQqq": null,
-        "relStrength3mQqq": 10.26,
+        "relStrength3mQqq": 10.27,
         "stressReturnQqq": 1.43,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
@@ -3301,8 +3301,8 @@
         "secYieldText": "5.96%",
         "week52Low": 70.89,
         "week52High": 76.55,
-        "range52w": 27.75,
-        "range52wClose": 72.4606,
+        "range52w": 27.74,
+        "range52wClose": 72.46,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
@@ -3425,8 +3425,8 @@
         "secYieldText": "6.09%",
         "week52Low": 70.65,
         "week52High": 76.55,
-        "range52w": 26.25,
-        "range52wClose": 72.1988,
+        "range52w": 26.27,
+        "range52wClose": 72.2,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-03-26",
         "range52wBasis": "Close",
@@ -3464,7 +3464,7 @@
         "corr1ySpy": null,
         "upCapture3ySpy": null,
         "downCapture3ySpy": null,
-        "relStrength3mSpy": 7.8,
+        "relStrength3mSpy": 7.81,
         "stressReturnSpy": 1.91,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
         "vsQqq1y": null,
@@ -3513,8 +3513,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 3.55,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.56,
           "yr1": 3.75,
           "yr3": null,
           "yr5": null,
@@ -3533,7 +3533,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 3.55,
+        "ytd": 3.56,
         "tr1y": 3.75,
         "tr3y": null,
         "tr5y": null,
@@ -3604,7 +3604,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 25,
       "history": 470
@@ -3637,8 +3637,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 5.64,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 4.94,
           "yr1": 6.58,
           "yr3": 10.33,
           "yr5": 3.66,
@@ -3657,7 +3657,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 5.64,
+        "ytd": 4.94,
         "tr1y": 6.58,
         "tr3y": 34.29,
         "tr5y": 19.71,
@@ -3666,8 +3666,8 @@
         "cagr5y": 3.66,
         "cagr10y": 9.59,
         "siAnn": null,
-        "dividendYield": 0.44,
-        "dividendYieldText": "0.44%",
+        "dividendYield": 0.46,
+        "dividendYieldText": "0.46%",
         "dividendYieldBasis": "official-other",
         "secYield": 0.42,
         "secYieldText": "0.42%",
@@ -3728,7 +3728,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 570,
       "history": 5791
@@ -3761,8 +3761,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 11.75,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 10.67,
           "yr1": 16.95,
           "yr3": 10.88,
           "yr5": 8.15,
@@ -3781,7 +3781,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 11.75,
+        "ytd": 10.67,
         "tr1y": 16.95,
         "tr3y": 36.34,
         "tr5y": 47.92,
@@ -3852,7 +3852,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 837,
       "history": 5791
@@ -4133,8 +4133,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.99,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -0.81,
           "yr1": -1.28,
           "yr3": 4.05,
           "yr5": 0.99,
@@ -4153,7 +4153,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.99,
+        "ytd": -0.81,
         "tr1y": -1.28,
         "tr3y": 12.66,
         "tr5y": 5.07,
@@ -4224,7 +4224,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 2342,
       "history": 4326
@@ -4257,8 +4257,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -2.51,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -2.18,
           "yr1": -4.29,
           "yr3": 0.84,
           "yr5": -3.27,
@@ -4277,7 +4277,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -2.51,
+        "ytd": -2.18,
         "tr1y": -4.29,
         "tr3y": 2.54,
         "tr5y": -15.3,
@@ -4348,7 +4348,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 2658,
       "history": 4326
@@ -4505,10 +4505,10 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.09,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.18,
           "yr1": -0.58,
-          "yr3": null,
+          "yr3": 3.43,
           "yr5": null,
           "yr10": null,
           "sinceInception": null
@@ -4525,12 +4525,12 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.09,
+        "ytd": 0.18,
         "tr1y": -0.58,
-        "tr3y": null,
+        "tr3y": 10.63,
         "tr5y": null,
         "tr10y": null,
-        "cagr3y": null,
+        "cagr3y": 3.43,
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
@@ -4542,7 +4542,7 @@
         "week52Low": 73.294,
         "week52High": 79.095,
         "range52w": 26.2,
-        "range52wClose": 74.8136,
+        "range52wClose": 74.814,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -4596,7 +4596,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 4027,
       "history": 764
@@ -4877,8 +4877,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 17.52,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 17.15,
           "yr1": 17.97,
           "yr3": 11.3,
           "yr5": 7.13,
@@ -4897,7 +4897,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 17.52,
+        "ytd": 17.15,
         "tr1y": 17.97,
         "tr3y": 37.89,
         "tr5y": 41.1,
@@ -4968,7 +4968,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 111,
       "history": 5791
@@ -5086,7 +5086,7 @@
         "beta1yQqq": -0.14,
         "corr1yQqq": -0.14,
         "upCapture3yQqq": 11.15,
-        "downCapture3yQqq": -79.21,
+        "downCapture3yQqq": -79.2,
         "relStrength3mQqq": -2.78,
         "stressReturnQqq": -6.16,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
@@ -5249,8 +5249,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 3.85,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 2.77,
           "yr1": 6.02,
           "yr3": null,
           "yr5": null,
@@ -5269,7 +5269,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 3.85,
+        "ytd": 2.77,
         "tr1y": 6.02,
         "tr3y": null,
         "tr5y": null,
@@ -5340,7 +5340,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 43,
       "history": 274
@@ -5409,8 +5409,8 @@
         "secYieldText": "—",
         "week52Low": 70.76,
         "week52High": 80.26,
-        "range52w": 15.36,
-        "range52wClose": 72.2192,
+        "range52w": 15.37,
+        "range52wClose": 72.22,
         "range52wAsOf": "2026-12-14",
         "range52wSince": "2026-04-16",
         "range52wBasis": "Close",
@@ -5497,8 +5497,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 6.51,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 5.33,
           "yr1": 11.95,
           "yr3": 14.41,
           "yr5": 8.59,
@@ -5517,7 +5517,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 6.51,
+        "ytd": 5.33,
         "tr1y": 11.95,
         "tr3y": 49.76,
         "tr5y": 51.01,
@@ -5588,7 +5588,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 4140,
       "history": 4914
@@ -5621,8 +5621,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 5,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.76,
           "yr1": 10.59,
           "yr3": 13.87,
           "yr5": 7.75,
@@ -5641,7 +5641,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 5,
+        "ytd": 3.76,
         "tr1y": 10.59,
         "tr3y": 47.64,
         "tr5y": 45.23,
@@ -5712,7 +5712,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 3955,
       "history": 5011
@@ -5993,8 +5993,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 16.63,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 15.21,
           "yr1": 23.31,
           "yr3": 16.45,
           "yr5": 12.58,
@@ -6013,7 +6013,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 16.63,
+        "ytd": 15.21,
         "tr1y": 23.31,
         "tr3y": 57.93,
         "tr5y": 80.85,
@@ -6084,7 +6084,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 680,
       "history": 2251
@@ -6402,15 +6402,15 @@
         "week52Low": 145.692,
         "week52High": 180.09,
         "range52w": 60.76,
-        "range52wClose": 166.592,
+        "range52wClose": 166.593,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -7.5,
+        "pctFrom52wHigh": -7.49,
         "athPrice": 180.09,
         "athDate": "2026-11-04",
         "athBasis": "daily closes since 2018-02-15",
-        "pctFromAth": -7.5,
+        "pctFromAth": -7.49,
         "volatility1y": 14.43,
         "sigmaFromMean60d": -2.29,
         "high60d": 180.09,
@@ -6423,7 +6423,7 @@
         "dividendCut10y": false,
         "paymentsPerYear": 4,
         "payFrequency": "quarterly",
-        "perf1y": 6.58,
+        "perf1y": 6.59,
         "perf3y": 32.2,
         "perf5y": 36.46,
         "perf10y": null,
@@ -6489,8 +6489,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 14.96,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 13.39,
           "yr1": 23.49,
           "yr3": 12.15,
           "yr5": 10.36,
@@ -6509,7 +6509,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 14.96,
+        "ytd": 13.39,
         "tr1y": 23.49,
         "tr3y": 41.05,
         "tr5y": 63.7,
@@ -6580,7 +6580,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 684,
       "history": 2251
@@ -6613,8 +6613,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 0.45,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.5,
           "yr1": 1.53,
           "yr3": null,
           "yr5": null,
@@ -6633,7 +6633,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 0.45,
+        "ytd": 0.5,
         "tr1y": 1.53,
         "tr3y": null,
         "tr5y": null,
@@ -6650,7 +6650,7 @@
         "week52Low": 71.31,
         "week52High": 75.89,
         "range52w": 2.29,
-        "range52wClose": 71.4148,
+        "range52wClose": 71.415,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -6704,7 +6704,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 658,
       "history": 318
@@ -6737,8 +6737,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.39,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -0.12,
           "yr1": -0.9,
           "yr3": 2.95,
           "yr5": 0.25,
@@ -6757,7 +6757,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.39,
+        "ytd": -0.12,
         "tr1y": -0.9,
         "tr3y": 9.13,
         "tr5y": 1.24,
@@ -6828,7 +6828,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 107,
       "history": 4326
@@ -6861,8 +6861,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 2.8,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 1.87,
           "yr1": 8.02,
           "yr3": 12.55,
           "yr5": 8.2,
@@ -6881,7 +6881,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 2.8,
+        "ytd": 1.87,
         "tr1y": 8.02,
         "tr3y": 42.57,
         "tr5y": 48.33,
@@ -6952,7 +6952,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1312,
       "history": 5512
@@ -7109,8 +7109,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 0.42,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.53,
           "yr1": 1.04,
           "yr3": null,
           "yr5": null,
@@ -7129,7 +7129,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 0.42,
+        "ytd": 0.53,
         "tr1y": 1.04,
         "tr3y": null,
         "tr5y": null,
@@ -7200,7 +7200,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1475,
       "history": 386
@@ -7233,8 +7233,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 1.63,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 1.74,
           "yr1": 1.8,
           "yr3": 3.71,
           "yr5": 2.2,
@@ -7253,7 +7253,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 1.63,
+        "ytd": 1.74,
         "tr1y": 1.8,
         "tr3y": 11.55,
         "tr5y": 11.51,
@@ -7324,7 +7324,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 99,
       "history": 4326
@@ -7605,8 +7605,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 0.2,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.49,
           "yr1": -0.47,
           "yr3": null,
           "yr5": null,
@@ -7625,7 +7625,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 0.2,
+        "ytd": 0.49,
         "tr1y": -0.47,
         "tr3y": null,
         "tr5y": null,
@@ -7642,7 +7642,7 @@
         "week52Low": 71.825,
         "week52High": 77.235,
         "range52w": 28.84,
-        "range52wClose": 73.3851,
+        "range52wClose": 73.385,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -7696,7 +7696,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 264,
       "history": 368
@@ -7853,8 +7853,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 9.98,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 8.81,
           "yr1": 11.85,
           "yr3": 13.53,
           "yr5": 9.02,
@@ -7873,7 +7873,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 9.98,
+        "ytd": 8.81,
         "tr1y": 11.85,
         "tr3y": 46.35,
         "tr5y": 54,
@@ -7944,7 +7944,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 344,
       "history": 5224
@@ -7977,8 +7977,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 6.33,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 5.14,
           "yr1": 9.59,
           "yr3": 8.88,
           "yr5": 4.61,
@@ -7997,7 +7997,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 6.33,
+        "ytd": 5.14,
         "tr1y": 9.59,
         "tr3y": 29.08,
         "tr5y": 25.27,
@@ -8068,7 +8068,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 425,
       "history": 2749
@@ -8101,8 +8101,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 13.4,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 12.36,
           "yr1": 14.59,
           "yr3": 9.66,
           "yr5": 4.68,
@@ -8121,7 +8121,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 13.4,
+        "ytd": 12.36,
         "tr1y": 14.59,
         "tr3y": 31.87,
         "tr5y": 25.67,
@@ -8130,15 +8130,15 @@
         "cagr5y": 4.68,
         "cagr10y": 8.82,
         "siAnn": null,
-        "dividendYield": 1.02,
-        "dividendYieldText": "1.02%",
+        "dividendYield": 1.03,
+        "dividendYieldText": "1.03%",
         "dividendYieldBasis": "official-other",
         "secYield": 0.95,
         "secYieldText": "0.95%",
         "week52Low": 120.25,
         "week52High": 153.98,
-        "range52w": 45.58,
-        "range52wClose": 135.624,
+        "range52w": 45.57,
+        "range52wClose": 135.62,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -8162,8 +8162,8 @@
         "perf1y": 8.04,
         "perf3y": 27.96,
         "perf5y": 19.14,
-        "perf10y": 111.32,
-        "perfSi": 442.39,
+        "perf10y": 111.31,
+        "perfSi": 442.37,
         "maxDrawdown1y": -14.13,
         "maxDrawdown3y": -27.34,
         "maxDrawdown5y": -27.44,
@@ -8176,13 +8176,13 @@
         "corr1ySpy": 0.82,
         "upCapture3ySpy": 90.5,
         "downCapture3ySpy": 112.85,
-        "relStrength3mSpy": 4.47,
+        "relStrength3mSpy": 4.46,
         "stressReturnSpy": -6.33,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
-        "vsQqq1y": 5.49,
+        "vsQqq1y": 5.48,
         "vsQqq3y": -7.13,
         "vsQqq5y": -6.22,
-        "vsQqq10y": -10.03,
+        "vsQqq10y": -10.04,
         "beta1yQqq": 0.56,
         "corr1yQqq": 0.74,
         "upCapture3yQqq": 43.88,
@@ -8192,7 +8192,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 357,
       "history": 4127
@@ -8597,8 +8597,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 0.43,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.72,
           "yr1": 0.13,
           "yr3": 3.71,
           "yr5": 0.57,
@@ -8617,7 +8617,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 0.43,
+        "ytd": 0.72,
         "tr1y": 0.13,
         "tr3y": 11.54,
         "tr5y": 2.89,
@@ -8688,7 +8688,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 4917,
       "history": 4326
@@ -8845,8 +8845,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -7.03,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -6.82,
           "yr1": -5.95,
           "yr3": 4.08,
           "yr5": -1.3,
@@ -8865,7 +8865,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -7.03,
+        "ytd": -6.82,
         "tr1y": -5.95,
         "tr3y": 12.74,
         "tr5y": -6.34,
@@ -8936,7 +8936,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 840,
       "history": 4090
@@ -8969,8 +8969,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 9.01,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 8.16,
           "yr1": 11.78,
           "yr3": 11.94,
           "yr5": 6.37,
@@ -8989,7 +8989,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 9.01,
+        "ytd": 8.16,
         "tr1y": 11.78,
         "tr3y": 40.28,
         "tr5y": 36.17,
@@ -9060,7 +9060,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 284,
       "history": 5791
@@ -9217,8 +9217,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 4.46,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.32,
           "yr1": 8.37,
           "yr3": 15.1,
           "yr5": 9.67,
@@ -9237,7 +9237,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 4.46,
+        "ytd": 3.32,
         "tr1y": 8.37,
         "tr3y": 52.49,
         "tr5y": 58.66,
@@ -9308,7 +9308,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1035,
       "history": 4118
@@ -9589,8 +9589,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 4.34,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.14,
           "yr1": 8.44,
           "yr3": 15.36,
           "yr5": 10.04,
@@ -9609,7 +9609,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 4.34,
+        "ytd": 3.14,
         "tr1y": 8.44,
         "tr3y": 53.52,
         "tr5y": 61.38,
@@ -9680,7 +9680,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 517,
       "history": 4127
@@ -10085,8 +10085,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -2.6,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -4.35,
           "yr1": -2.59,
           "yr3": 18.11,
           "yr5": 7.84,
@@ -10105,7 +10105,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -2.6,
+        "ytd": -4.35,
         "tr1y": -2.59,
         "tr3y": 64.77,
         "tr5y": 45.88,
@@ -10176,7 +10176,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 114,
       "history": 5624
@@ -10209,8 +10209,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 12.31,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 10.75,
           "yr1": 18.13,
           "yr3": 15.51,
           "yr5": 8.16,
@@ -10229,7 +10229,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 12.31,
+        "ytd": 10.75,
         "tr1y": 18.13,
         "tr3y": 54.14,
         "tr5y": 48.05,
@@ -10300,7 +10300,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 2418,
       "history": 5512
@@ -10333,8 +10333,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.11,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.13,
           "yr1": -0.46,
           "yr3": 3.67,
           "yr5": null,
@@ -10353,7 +10353,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.11,
+        "ytd": 0.13,
         "tr1y": -0.46,
         "tr3y": 11.4,
         "tr5y": null,
@@ -10369,8 +10369,8 @@
         "secYieldText": "5.35%",
         "week52Low": 73.62,
         "week52High": 79.286,
-        "range52w": 24.63,
-        "range52wClose": 75.0153,
+        "range52w": 24.62,
+        "range52wClose": 75.015,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -10424,7 +10424,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 3719,
       "history": 769
@@ -10457,8 +10457,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.35,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.43,
           "yr1": -1.59,
           "yr3": 12.27,
           "yr5": 6.89,
@@ -10477,7 +10477,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.35,
+        "ytd": 0.43,
         "tr1y": -1.59,
         "tr3y": 41.52,
         "tr5y": 39.55,
@@ -10548,7 +10548,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 75,
       "history": 5791
@@ -10829,8 +10829,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 5.27,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.99,
           "yr1": 11.4,
           "yr3": 13.63,
           "yr5": 6.75,
@@ -10849,7 +10849,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 5.27,
+        "ytd": 3.99,
         "tr1y": 11.4,
         "tr3y": 46.73,
         "tr5y": 38.63,
@@ -10920,7 +10920,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 6769,
       "history": 2099
@@ -11077,8 +11077,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 4.61,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.43,
           "yr1": 9.05,
           "yr3": 14.36,
           "yr5": 8.68,
@@ -11097,7 +11097,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 4.61,
+        "ytd": 3.43,
         "tr1y": 9.05,
         "tr3y": 49.56,
         "tr5y": 51.64,
@@ -11168,7 +11168,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 10364,
       "history": 4682
@@ -11449,8 +11449,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -1.25,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -1.35,
           "yr1": -0.07,
           "yr3": null,
           "yr5": null,
@@ -11469,7 +11469,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": -1.25,
+        "ytd": -1.35,
         "tr1y": -0.07,
         "tr3y": null,
         "tr5y": null,
@@ -11540,7 +11540,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 4163,
       "history": 733
@@ -11573,8 +11573,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.54,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -0.63,
           "yr1": 0.69,
           "yr3": null,
           "yr5": null,
@@ -11593,7 +11593,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": -0.54,
+        "ytd": -0.63,
         "tr1y": 0.69,
         "tr3y": null,
         "tr5y": null,
@@ -11664,7 +11664,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 7442,
       "history": 733
@@ -11697,8 +11697,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -2.08,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -2.26,
           "yr1": -0.38,
           "yr3": null,
           "yr5": null,
@@ -11717,7 +11717,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": -2.08,
+        "ytd": -2.26,
         "tr1y": -0.38,
         "tr3y": null,
         "tr5y": null,
@@ -11788,7 +11788,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 5311,
       "history": 400
@@ -11945,8 +11945,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.02,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 0.28,
           "yr1": -0.72,
           "yr3": null,
           "yr5": null,
@@ -11965,7 +11965,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": -0.02,
+        "ytd": 0.28,
         "tr1y": -0.72,
         "tr3y": null,
         "tr5y": null,
@@ -12036,7 +12036,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 290,
       "history": 368
@@ -12565,8 +12565,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 15.62,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 14.6,
           "yr1": 19.62,
           "yr3": 15.56,
           "yr5": 11.03,
@@ -12585,7 +12585,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 15.62,
+        "ytd": 14.6,
         "tr1y": 19.62,
         "tr3y": 54.33,
         "tr5y": 68.71,
@@ -12656,7 +12656,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 310,
       "history": 5791
@@ -12689,8 +12689,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 5.24,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 4.47,
           "yr1": 6.77,
           "yr3": 11.43,
           "yr5": 4.35,
@@ -12709,7 +12709,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 5.24,
+        "ytd": 4.47,
         "tr1y": 6.77,
         "tr3y": 38.38,
         "tr5y": 23.72,
@@ -12780,7 +12780,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1148,
       "history": 4118
@@ -12937,8 +12937,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 10.72,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 9.4,
           "yr1": 16.57,
           "yr3": 10.45,
           "yr5": 6.3,
@@ -12957,7 +12957,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 10.72,
+        "ytd": 9.4,
         "tr1y": 16.57,
         "tr3y": 34.73,
         "tr5y": 35.73,
@@ -12973,8 +12973,8 @@
         "secYieldText": "2.03%",
         "week52Low": 159.93,
         "week52High": 200.77,
-        "range52w": 31.62,
-        "range52wClose": 172.8434,
+        "range52w": 31.61,
+        "range52wClose": 172.84,
         "range52wAsOf": "2026-12-14",
         "range52wSince": null,
         "range52wBasis": "Close",
@@ -12986,7 +12986,7 @@
         "volatility1y": 16.37,
         "sigmaFromMean60d": -2.93,
         "high60d": 192.85,
-        "low60d": 172.8434,
+        "low60d": 172.84,
         "dividendRate": 3.196,
         "dividendGrowth": 11.37,
         "dividendGrowth3y": 4.45,
@@ -12995,11 +12995,11 @@
         "dividendCut10y": false,
         "paymentsPerYear": 4,
         "payFrequency": "quarterly",
-        "perf1y": 4.63,
+        "perf1y": 4.62,
         "perf3y": 27.18,
-        "perf5y": 22.78,
+        "perf5y": 22.77,
         "perf10y": 68.89,
-        "perfSi": 237.39,
+        "perfSi": 237.38,
         "maxDrawdown1y": -13.45,
         "maxDrawdown3y": -26.72,
         "maxDrawdown5y": -26.72,
@@ -13011,7 +13011,7 @@
         "beta1ySpy": 0.8,
         "corr1ySpy": 0.75,
         "upCapture3ySpy": 104.72,
-        "downCapture3ySpy": 130.74,
+        "downCapture3ySpy": 130.75,
         "relStrength3mSpy": -2.38,
         "stressReturnSpy": -6.3,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
@@ -13028,7 +13028,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1436,
       "history": 4118
@@ -13061,8 +13061,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -3.51,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -4.83,
           "yr1": 0.52,
           "yr3": 15.23,
           "yr5": 8.74,
@@ -13081,7 +13081,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -3.51,
+        "ytd": -4.83,
         "tr1y": 0.52,
         "tr3y": 52.98,
         "tr5y": 52.05,
@@ -13152,7 +13152,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 141,
       "history": 5791
@@ -13185,8 +13185,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 3.13,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 3.17,
           "yr1": 3.45,
           "yr3": 4.79,
           "yr5": 3.82,
@@ -13205,7 +13205,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 3.13,
+        "ytd": 3.17,
         "tr1y": 3.45,
         "tr3y": 15.06,
         "tr5y": 20.61,
@@ -13276,7 +13276,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 1357,
       "history": 1450
@@ -13433,8 +13433,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 10.29,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 9.06,
           "yr1": 16.38,
           "yr3": null,
           "yr5": null,
@@ -13453,7 +13453,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns"
       },
       "metrics": {
-        "ytd": 10.29,
+        "ytd": 9.06,
         "tr1y": 16.38,
         "tr3y": null,
         "tr5y": null,
@@ -13524,7 +13524,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 76,
       "history": 274
@@ -13681,8 +13681,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": -0.82,
+          "asOfDate": "Dec 14 2026",
+          "ytd": -2.07,
           "yr1": 4.44,
           "yr3": 11.37,
           "yr5": 4.27,
@@ -13701,7 +13701,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": -0.82,
+        "ytd": -2.07,
         "tr1y": 4.44,
         "tr3y": 38.12,
         "tr5y": 23.25,
@@ -13772,7 +13772,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 6644,
       "history": 5512
@@ -14177,8 +14177,8 @@
       },
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 11 2026",
-          "ytd": 10.72,
+          "asOfDate": "Dec 14 2026",
+          "ytd": 9.71,
           "yr1": 13.03,
           "yr3": 14.5,
           "yr5": 10.23,
@@ -14197,7 +14197,7 @@
         "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
       },
       "metrics": {
-        "ytd": 10.72,
+        "ytd": 9.71,
         "tr1y": 13.03,
         "tr3y": 50.13,
         "tr5y": 62.78,
@@ -14242,7 +14242,7 @@
         "perfSi": 206.62,
         "maxDrawdown1y": -7.37,
         "maxDrawdown3y": -14.46,
-        "maxDrawdown5y": -15.84,
+        "maxDrawdown5y": -15.85,
         "maxDrawdown10y": -35.21,
         "vsSpy1y": 5.16,
         "vsSpy3y": -0.78,
@@ -14268,7 +14268,7 @@
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
         "benchmarkAsOf": "2026-12-14",
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
-        "performanceAsOf": "2026-12-11"
+        "performanceAsOf": "2026-12-14"
       },
       "holdings": 607,
       "history": 5085
