@@ -1109,13 +1109,14 @@
       "holdings/018.json",
       "holdings/019.json",
       "holdings/020.json",
-      "holdings/021.json"
+      "holdings/021.json",
+      "holdings/022.json"
     ],
     "pageSize": 250,
-    "totalRows": 5241,
-    "asOfDate": "2026-12-11",
+    "totalRows": 5376,
+    "asOfDate": "2026-12-14",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 11 2026"
+    "asOf": "Dec 14 2026"
   },
   "history": {
     "pages": [

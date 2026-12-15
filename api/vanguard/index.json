@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:55:08.624Z",
+  "generatedAt": "2026-12-15T13:24:03.030Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "funds": 116,
-    "holdings": 216022,
+    "holdings": 216158,
     "history": 370554
   },
   "funds": [
@@ -506,7 +506,7 @@
         "returnsBasis": "official Vanguard YTD returns; 1-year returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 6615,
+      "holdings": 6614,
       "history": 262
     },
     {
@@ -2366,7 +2366,7 @@
         "returnsBasis": "unavailable",
         "performanceAsOf": null
       },
-      "holdings": 613,
+      "holdings": 612,
       "history": 186
     },
     {
@@ -4102,7 +4102,7 @@
         "returnsBasis": "unavailable",
         "performanceAsOf": null
       },
-      "holdings": 1862,
+      "holdings": 1861,
       "history": 138
     },
     {
@@ -4598,7 +4598,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 4027,
+      "holdings": 4031,
       "history": 764
     },
     {
@@ -5218,7 +5218,7 @@
         "returnsBasis": "unavailable",
         "performanceAsOf": null
       },
-      "holdings": 610,
+      "holdings": 614,
       "history": 172
     },
     {
@@ -5838,7 +5838,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 1036,
+      "holdings": 1037,
       "history": 308
     },
     {
@@ -6210,7 +6210,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 657,
+      "holdings": 656,
       "history": 2250
     },
     {
@@ -7202,7 +7202,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 1475,
+      "holdings": 1479,
       "history": 386
     },
     {
@@ -7698,7 +7698,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 264,
+      "holdings": 266,
       "history": 368
     },
     {
@@ -10426,7 +10426,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 3719,
+      "holdings": 3714,
       "history": 769
     },
     {
@@ -10922,7 +10922,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 6769,
+      "holdings": 6768,
       "history": 2099
     },
     {
@@ -11294,7 +11294,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 5241,
+      "holdings": 5376,
       "history": 2318
     },
     {
@@ -13278,7 +13278,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-14"
       },
-      "holdings": 1357,
+      "holdings": 1353,
       "history": 1450
     },
     {
@@ -14242,7 +14242,7 @@
         "perfSi": 206.62,
         "maxDrawdown1y": -7.37,
         "maxDrawdown3y": -14.46,
-        "maxDrawdown5y": -15.85,
+        "maxDrawdown5y": -15.84,
         "maxDrawdown10y": -35.21,
         "vsSpy1y": 5.16,
         "vsSpy3y": -0.78,
