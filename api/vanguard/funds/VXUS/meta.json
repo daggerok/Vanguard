@@ -75,9 +75,9 @@
       "asOfDate": "Dec 14 2026",
       "ytd": 3.34,
       "yr1": 9.91,
-      "yr3": 13.59,
-      "yr5": 7.47,
-      "yr10": 8.42,
+      "yr3": 13.66,
+      "yr5": 7.14,
+      "yr10": 8.35,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -685,9 +685,9 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4029,
-    "asOfDate": "2026-12-14",
+    "totalRows": 4030,
+    "asOfDate": "2026-12-15",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 14 2026"
+    "asOf": "Dec 15 2026"
   }
 }
