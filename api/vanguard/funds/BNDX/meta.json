@@ -75,9 +75,9 @@
       "asOfDate": "Dec 17 2026",
       "ytd": 1.53,
       "yr1": 0.81,
-      "yr3": 2.38,
-      "yr5": 0,
-      "yr10": 1.69,
+      "yr3": 2.4,
+      "yr5": 0.01,
+      "yr10": 1.7,
       "sinceInception": null
     },
     "quarterEnd": {
