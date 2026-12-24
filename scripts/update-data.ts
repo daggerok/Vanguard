@@ -244,7 +244,9 @@ const DEFAULT_ROOT = new URL("../api/vanguard/", import.meta.url);
 let ROOT = DEFAULT_ROOT;
 let FUNDS = new URL("funds/", ROOT);
 export const DEFAULT_SEC_UA = "";
-const vanguardUa = (): string => activeConfig.secUa || 'daggerok ETF feed'; // the SEC_UA contact of the run, a plain tool name when blank
+// Every request except SEC: the plain name of the tool. The SEC_UA contact goes to sec.gov only (secHeaders): since 2026-12-19
+// the Vanguard sites answer 403 to any User-Agent with an email address in it, from GitHub Actions and from a home network alike.
+const TOOL_UA = 'daggerok ETF feed';
 
 const HISTORY_HEADERS = [
   "Date",
@@ -684,7 +686,7 @@ async function writeAtomic(url: URL, text: string): Promise<boolean> {
   return true;
 }
 async function fetchJson(url: string, headers: Record<string, string> = {}): Promise<any> {
-  const response = await httpFetch(url, { headers: { "User-Agent": vanguardUa(), ...headers } });
+  const response = await httpFetch(url, { headers: { "User-Agent": TOOL_UA, ...headers } });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText} for ${url}`);
   return response.json();
 }
@@ -767,7 +769,7 @@ async function fetchWorkplaceFundDetails(portId: string) {
   try {
     const res = await httpFetch(url, {
       headers: {
-        "User-Agent": vanguardUa(),
+        "User-Agent": TOOL_UA,
         Referer: `https://workplace.vanguard.com/investments/product-details/fund/${portId}`,
         Accept: "application/json",
       },
@@ -794,7 +796,7 @@ async function officialProfile(ticker: string, name: string) {
   // Step 1: get advisor page for portId and fallback metrics
   try {
     const response = await httpFetch(advisorUrl, {
-      headers: { "User-Agent": vanguardUa(), Accept: "text/html" },
+      headers: { "User-Agent": TOOL_UA, Accept: "text/html" },
     });
     if (response.ok) {
       raw = await response.text();
@@ -1822,7 +1824,7 @@ async function vanguardAdditionalFundData(ticker: string): Promise<VanguardAddit
   try {
     const response = await httpFetch(url, {
       headers: {
-        "User-Agent": vanguardUa(),
+        "User-Agent": TOOL_UA,
         Accept: "application/json",
         Referer: `https://investor.vanguard.com/investment-products/etfs/profile/${ticker.toLowerCase()}`,
       },
@@ -1843,12 +1845,13 @@ async function vanguardAdditionalFundData(ticker: string): Promise<VanguardAddit
 // published holdings); this section loads the SEC tables and maps the sheet.
 // ---------------------------------------------------------------------------
 
-function secHeaders(): Record<string, string> {
-  return { "User-Agent": activeConfig.secUa, Accept: "application/json, application/xml, text/xml, text/plain" };
+// the N-PORT reader also loads the Nasdaq listing tables through fetchSecText: they get the tool name, not the SEC contact
+function secHeaders(url: string): Record<string, string> {
+  return { "User-Agent": secContactHost(url) ? activeConfig.secUa : TOOL_UA, Accept: "application/json, application/xml, text/xml, text/plain" };
 }
 
 async function fetchSecText(url: string, label: string): Promise<string> {
-  const response = await httpFetch(url, { headers: secHeaders() });
+  const response = await httpFetch(url, { headers: secHeaders(url) });
   if (response.ok) return response.text();
   throw new Error(`${response.status} ${response.statusText} for ${label}`);
 }
@@ -2414,7 +2417,7 @@ Controls (defaults in scripts/update-data.config.json; precedence: file < advanc
   HISTORY_PAGE_SIZE    rows in each generated daily-history JSON page (integer >= 1)
   MAX_RETRIES          retries after the initial request of every source (integer 1-5, anything else is an error)
   HISTORY_RANGE        Yahoo request window: max or Ny (e.g. 5y); older published history is kept
-  SEC_UA               SEC and Vanguard User-Agent (default the line of ~/.config/daggerok/sec-ua)
+  SEC_UA               SEC User-Agent, sent to sec.gov only (default the line of ~/.config/daggerok/sec-ua)
   SKIP_YAHOO           do not request Yahoo Finance; previously published history and distributions are kept (true/false)
   EDGAR_FALLBACK       use SEC N-PORT-P holdings when the Vanguard feed has none (true/false)
   VERBOSE              print per-fund retry and fallback notices (true/false)
