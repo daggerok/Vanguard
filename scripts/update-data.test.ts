@@ -436,13 +436,14 @@ const DIVIDEND_KEYS = ["dividendRate", "dividendGrowth", "dividendGrowth3y", "di
 const BENCHMARK_KEYS = ["perf1y", "perf3y", "perf5y", "perf10y", "perfSi", "maxDrawdown1y", "maxDrawdown3y", "maxDrawdown5y", "maxDrawdown10y",
   "vsSpy1y", "vsSpy3y", "vsSpy5y", "vsSpy10y", "beta1ySpy", "corr1ySpy", "upCapture3ySpy", "downCapture3ySpy", "relStrength3mSpy", "stressReturnSpy", "stressBasisSpy",
   "vsQqq1y", "vsQqq3y", "vsQqq5y", "vsQqq10y", "beta1yQqq", "corr1yQqq", "upCapture3yQqq", "downCapture3yQqq", "relStrength3mQqq", "stressReturnQqq", "stressBasisQqq", "benchmarkAsOf"];
-function mockFeed(opts: { delayMs?: number; failYahoo?: boolean; noHoldings?: boolean; nportAsOf?: string; nportSeries?: string; urls?: string[]; adjclose?: number[]; holdingsWeightKey?: string; down?: boolean; downTicker?: string; chartDays?: number; inception?: string } = {}) {
+function mockFeed(opts: { delayMs?: number; failYahoo?: boolean; noHoldings?: boolean; nportAsOf?: string; nportSeries?: string; urls?: string[]; agents?: [string, string][]; adjclose?: number[]; holdingsWeightKey?: string; down?: boolean; downTicker?: string; chartDays?: number; inception?: string } = {}) {
   const inflight = new Set<string>();
   let peak = 0;
   const epoch = (iso: string) => Date.parse(`${iso}T00:00:00Z`) / 1000;
-  const fetchMock = (async (input: any) => {
+  const fetchMock = (async (input: any, init?: RequestInit) => {
     const url = String(input?.url ?? input);
     opts.urls?.push(url);
+    opts.agents?.push([new URL(url).hostname, new Headers(init?.headers).get("User-Agent") ?? ""]);
     const ticker = /\/(?:chart\/|profile\/)([A-Z]+)(?:-|\?)/.exec(url)?.[1] ?? "";
     if (ticker) { inflight.add(ticker); peak = Math.max(peak, inflight.size); }
     if (opts.delayMs) await new Promise((resolve) => realSetTimeout(resolve, opts.delayMs));
@@ -542,6 +543,16 @@ describe("pipeline", () => {
     const holdings = jsonOf(dir, "funds/VOO/holdings/001.json");
     expect(holdings.headers).toEqual(HOLDINGS_HEADERS_BASE);
     expect(holdings.rows[0]).toMatchObject({ Name: "A Corp", Ticker: "AAA", Identifier: "123456789", Weight: "100.00%" });
+  });
+
+  test("the SEC_UA contact goes to sec.gov only: Vanguard answers 403 to a User-Agent with an email address", async () => {
+    const agents: [string, string][] = [];
+    await runOffline({ TICKERS: "VOO", SEC_UA: "Test Contact test@example.com" }, undefined, { agents, noHoldings: true, nportAsOf: "2026-03-31" });
+    const isSec = ([host]: [string, string]) => /(^|\.)sec\.gov$/.test(host);
+    expect(new Set(agents.filter(isSec).map(([, agent]) => agent))).toEqual(new Set(["Test Contact test@example.com"]));
+    const others = agents.filter((entry) => !isSec(entry));
+    expect(others.map(([host]) => host)).toEqual(expect.arrayContaining(["investor.vanguard.com", "advisors.vanguard.com", "workplace.vanguard.com"]));
+    expect(others.filter(([, agent]) => agent.includes("@") || !agent)).toEqual([]);
   });
 
   test("a metric filter keeps a failing fund out of the feed", async () => {
