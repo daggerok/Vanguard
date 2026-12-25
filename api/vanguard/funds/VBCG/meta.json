@@ -41,9 +41,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$72.27",
-    "value": 72.265,
-    "asOfDate": "Dec 24 2026"
+    "display": "$72.23",
+    "value": 72.23,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.16%",
