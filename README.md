@@ -67,7 +67,7 @@ The feed has exactly the same layout as the sibling ETF repositories, so one sha
 
 Each row carries a `metrics` object that powers the catalog columns and the metric filters. Percent numbers, `null` when unavailable, never 0:
 
-- `ytd` and `tr1y` - cumulative YTD and 1-year total return: the figure Vanguard publishes when there is one, else derived from Yahoo adjusted closes
+- `ytd` and `tr1y` - cumulative YTD and 1-year total return: the figure Vanguard publishes when there is one, else derived from Yahoo adjusted closes. Vanguard's 1-year figure is as of the month end, so it is used only when its date equals the YTD date, else 1-year is derived
 - `tr3y`, `tr5y`, `tr10y` - cumulative total return over 3, 5 and 10 years, `(1 + CAGR)^n - 1`
 - `cagr3y`, `cagr5y`, `cagr10y` - annualized return over 3, 5 and 10 years, derived from Yahoo adjusted market-price closes (not NAV)
 - `siAnn` - always `null`: Vanguard publishes no since-inception figure in these sources

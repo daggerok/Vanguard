@@ -1526,6 +1526,16 @@ function joinWords(items: string[]): string {
 }
 
 /**
+ * Vanguard's own 1-year figure is as of the last month end, while the published returns carry one date (the YTD one, a
+ * daily figure). The official value is used only when both are of the same day, else null and `buildMetrics` derives
+ * the 1-year return from prices like the longer periods.
+ */
+export function officialOneYearAt(oneYear: { value?: unknown; asOf?: unknown } | null | undefined, officialAsOf: unknown): number | null {
+  const asOf = toIsoDate(officialAsOf);
+  return oneYear?.value && asOf && toIsoDate(oneYear.asOf) === asOf ? numberOrNull(oneYear.value) : null;
+}
+
+/**
  * ytd and tr1y are cumulative total returns in percent (Vanguard's own figure when
  * published, else derived); tr3y/tr5y/tr10y are cumulative and cagr3y/cagr5y/cagr10y
  * annualized, both derived from Yahoo adjusted market-price closes and left null when
@@ -2275,7 +2285,7 @@ async function runUpdate(config: UpdaterConfig, softDeadlineMs: number) {
       secYield: official.sec?.value ? numberOrNull(official.sec.value) : prev.secYield,
       secYieldAsOf: toIsoDate(official.sec?.asOf) || prev.secYieldAsOf,
       officialYtd: official.ytd?.value ? numberOrNull(official.ytd.value) : null,
-      officialOneYear: official.oneYear?.value ? numberOrNull(official.oneYear.value) : null,
+      officialOneYear: officialOneYearAt(official.oneYear, official.ytd?.asOf),
       officialAsOf: official.ytd?.asOf ?? null,
       cusip: official.cusip ?? prev.cusip,
       exchange: official.exchange ?? prev.exchange,
