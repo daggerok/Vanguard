@@ -41,9 +41,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$66.22",
-    "value": 66.22,
-    "asOfDate": "Dec 23 2026"
+    "display": "$66.24",
+    "value": 66.2383,
+    "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
     "display": "0.05%",
@@ -1002,10 +1002,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 4,
-    "asOfDate": "2026-11-30",
-    "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Nov 30 2026"
+    "totalRows": 3,
+    "asOfDate": "2026-12-23",
+    "source": "TradingView",
+    "asOf": "Dec 23 2026"
   },
   "history": {
     "pages": [
