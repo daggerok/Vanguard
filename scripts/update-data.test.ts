@@ -9,7 +9,7 @@ import {
   assembleFund, buildIndex, catalogOnlyRow, closedFund, buildMetrics, configureLanes, distributionRows, filterMetricsOf, formatDisplayDate, hasDeferredFilters,
   historyPageRows, historyWindowStartEpoch, holdingIdentifier, holdingsWeightCount, httpFetch, installSystemCa, isCertError,
   isoFromDisplayDate, isinFromCusip, latestQuote, nportHoldingRows, nportIsFresh, nportTickers, paceRequest, parseAmount, parseAumRange,
-  parseNportFiling, parseRange, parseSecCompanyNames, parseSecFundTickers, parseVanguardHoldingDetails, parseVanguardOfficialHistory, passesMetricFilters,
+  parseNportFiling, parseRange, parseSecCompanyNames, parseSecFundTickers, parseVanguardHoldingDetails, parseVanguardOfficialHistory, passesMetricFilters, officialOneYearAt,
   passesStaticFilters, withYieldBasis, paymentsPerYear, previousValues, readConfig, resolveControls, run, runtimeControls, selectBatch,
   standardHoldingHeaders, standardHoldingRow, summary, toIsoDate, yahooChartUrl, ytdFromRows, holdingsGuard, withRange52w, withSwing, withDividends, withBenchmark,
   cliFlags, CLI_FLAGS_HELP,
@@ -921,5 +921,16 @@ describe("network", () => {
     const [period1, period2] = [Number(request.searchParams.get("period1")), Number(request.searchParams.get("period2"))];
     expect(period1).toBeGreaterThan(0);
     expect(Math.round((period2 - period1) / 86_400 / 365.25)).toBe(5);
+  });
+});
+
+describe("official 1-year return and the date it is published under", () => {
+  test("a month-end figure next to a daily YTD date is not used", () => {
+    expect(officialOneYearAt({ value: "12.63", asOf: "11/30/2026" }, "2026-12-22")).toBeNull();
+    expect(officialOneYearAt({ value: "12.63", asOf: "2026-11-30" }, null)).toBeNull();
+    expect(officialOneYearAt({ value: "12.63", asOf: null }, "2026-12-22")).toBeNull();
+  });
+  test("a figure of the same day is used, whatever the date format", () => {
+    expect(officialOneYearAt({ value: "4.25", asOf: "12/22/2026" }, "2026-12-22")).toBe(4.25);
   });
 });
