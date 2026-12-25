@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:01:28.009Z",
+  "generatedAt": "2026-12-25T03:35:52.124Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -630,7 +630,7 @@
         "returnsBasis": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)",
         "performanceAsOf": "2026-12-23"
       },
-      "holdings": 3,
+      "holdings": 4,
       "history": 2116
     },
     {
