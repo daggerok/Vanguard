@@ -547,9 +547,9 @@ describe("pipeline", () => {
 
   test("the SEC_UA contact goes to sec.gov only: Vanguard answers 403 to a User-Agent with an email address", async () => {
     const agents: [string, string][] = [];
-    await runOffline({ TICKERS: "VOO", SEC_UA: "Test Contact test@example.com" }, undefined, { agents, noHoldings: true, nportAsOf: "2026-03-31" });
+    await runOffline({ TICKERS: "VOO", SEC_UA: "Test Contact test@invalid.test" }, undefined, { agents, noHoldings: true, nportAsOf: "2026-03-31" });
     const isSec = ([host]: [string, string]) => /(^|\.)sec\.gov$/.test(host);
-    expect(new Set(agents.filter(isSec).map(([, agent]) => agent))).toEqual(new Set(["Test Contact test@example.com"]));
+    expect(new Set(agents.filter(isSec).map(([, agent]) => agent))).toEqual(new Set(["Test Contact test@invalid.test"]));
     const others = agents.filter((entry) => !isSec(entry));
     expect(others.map(([host]) => host)).toEqual(expect.arrayContaining(["investor.vanguard.com", "advisors.vanguard.com", "workplace.vanguard.com"]));
     expect(others.filter(([, agent]) => agent.includes("@") || !agent)).toEqual([]);
