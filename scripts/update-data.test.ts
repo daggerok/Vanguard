@@ -1,4 +1,5 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -18,7 +19,7 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console / clock
 // ---------------------------------------------------------------------------
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), "utf8");
 // Control override tables share one declared type so the literals do not widen into a union with optional undefined keys.
 const cases = (list: Record<string, string>[]): Record<string, string>[] => list;
 const file = (): Record<string, string> => JSON.parse(read("scripts/update-data.config.json"));
