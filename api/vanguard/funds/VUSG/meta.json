@@ -46,8 +46,8 @@
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "—",
-    "value": null
+    "display": "-0.12%",
+    "value": -0.12
   },
   "aum": {
     "display": "$46.1M",
