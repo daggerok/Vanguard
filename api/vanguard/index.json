@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:00:49.595Z",
+  "generatedAt": "2026-12-26T01:31:32.786Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -5086,7 +5086,7 @@
         "beta1yQqq": -0.11,
         "corr1yQqq": -0.11,
         "upCapture3yQqq": 11.15,
-        "downCapture3yQqq": -79.21,
+        "downCapture3yQqq": -79.2,
         "relStrength3mQqq": 7.42,
         "stressReturnQqq": -6.16,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
@@ -13011,7 +13011,7 @@
         "beta1ySpy": 0.79,
         "corr1ySpy": 0.76,
         "upCapture3ySpy": 104.72,
-        "downCapture3ySpy": 130.74,
+        "downCapture3ySpy": 130.75,
         "relStrength3mSpy": -2.39,
         "stressReturnSpy": -9.34,
         "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
