@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -312,7 +312,7 @@ async function mapWithConcurrency<T, R>(
 }
 import { appendFile, mkdir, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
 
-const DEFAULT_ROOT = new URL("../api/vanguard/", import.meta.url);
+const DEFAULT_ROOT = new URL("../api/vanguard/", pathToFileURL(__filename).href);
 let ROOT = DEFAULT_ROOT;
 let FUNDS = new URL("funds/", ROOT);
 export const DEFAULT_SEC_UA = "";
@@ -1183,7 +1183,7 @@ export function parseVanguardOfficialHistory(data: any): OfficialPricePoint[] {
     }
   }
 
-  return [...points.values()].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  return Array.from(points.values()).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
 }
 
 /**
@@ -1244,7 +1244,7 @@ export function historyPageRows(rows: any[], officialHistory: OfficialPricePoint
       Source: "vanguard-official",
     });
   }
-  return [...byDate.values()].sort((a: any, b: any) => (a.Date < b.Date ? -1 : a.Date > b.Date ? 1 : 0));
+  return Array.from(byDate.values()).sort((a: any, b: any) => (a.Date < b.Date ? -1 : a.Date > b.Date ? 1 : 0));
 }
 
 /**
@@ -1758,7 +1758,7 @@ export function withYieldBasis(row: any): any {
 export function isinFromCusip(cusip: string | null): string | null {
   if (!cusip || !/^[0-9A-Z]{9}$/i.test(cusip)) return null;
   const body = `US${cusip.toUpperCase()}`;
-  const digits = [...body].map((ch) => (/[A-Z]/.test(ch) ? String(ch.charCodeAt(0) - 55) : ch)).join("");
+  const digits = Array.from(body).map((ch) => (/[A-Z]/.test(ch) ? String(ch.charCodeAt(0) - 55) : ch)).join("");
   let sum = 0;
   for (let i = 0; i < digits.length; i += 1) {
     let d = Number(digits[digits.length - 1 - i]);
@@ -2080,7 +2080,7 @@ async function writePages(dir: URL, ticker: string, kind: string, headers: strin
       }
     } catch {}
   };
-  return { pages: [...kept].sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, removeStale };
+  return { pages: Array.from(kept).sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, removeStale };
 }
 
 function configLogEntries(config: UpdaterConfig): Record<string, string> {
@@ -2440,7 +2440,7 @@ export const CONTROL_NAMES = [
 /** Legacy environment names that still work; `VANGUARD_<NAME>` is accepted for every control. The plain name wins, then the brand name, then these. */
 export const ENV_ALIASES: Record<string, string[]> = { HISTORY_PAGE_SIZE: ["HISTORICAL_PAGE_SIZE"] };
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL("./update-data.config.json", import.meta.url);
+export const CONFIG_FILE_URL = new URL("./update-data.config.json", pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -2531,7 +2531,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   await run(readConfig(controls));
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error: unknown) => {
     console.error(`[ error     ] ${cleanText(error instanceof Error ? error.message : error)}`);
     process.exitCode = 1;
