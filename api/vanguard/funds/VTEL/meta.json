@@ -36,18 +36,18 @@
     "net": 0.09
   },
   "nav": {
-    "display": "$96.21",
-    "value": 96.21,
-    "asOfDate": "Dec 24 2026"
+    "display": "$96.62",
+    "value": 96.62,
+    "asOfDate": "Dec 28 2026"
   },
   "marketPrice": {
-    "display": "$96.51",
-    "value": 96.51,
-    "asOfDate": "Dec 24 2026"
+    "display": "$96.71",
+    "value": 96.71,
+    "asOfDate": "Dec 28 2026"
   },
   "premiumDiscount": {
-    "display": "0.31%",
-    "value": 0.31
+    "display": "0.09%",
+    "value": 0.09
   },
   "aum": {
     "display": "$498.5M",
@@ -67,14 +67,14 @@
     "secYield": 4.72,
     "secYieldText": "4.72%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-23",
+    "secYieldAsOf": "2026-12-24",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24 2026",
-      "ytd": -3.24,
-      "yr1": -3.44,
+      "asOfDate": "Dec 28 2026",
+      "ytd": -2.83,
+      "yr1": -2.62,
       "yr3": null,
       "yr5": null,
       "yr10": null,
@@ -292,22 +292,23 @@
       "holdings/020.json",
       "holdings/021.json",
       "holdings/022.json",
-      "holdings/023.json"
+      "holdings/023.json",
+      "holdings/024.json"
     ],
     "pageSize": 250,
-    "totalRows": 5617,
-    "asOfDate": "2026-12-23",
+    "totalRows": 5988,
+    "asOfDate": "2026-12-28",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 23 2026"
+    "asOf": "Dec 28 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 408,
-    "asOfDate": "2026-12-24",
+    "totalRows": 410,
+    "asOfDate": "2026-12-29",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 24 2026"
+    "asOf": "Dec 29 2026"
   }
 }
