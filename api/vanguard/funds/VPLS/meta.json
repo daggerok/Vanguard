@@ -36,18 +36,18 @@
     "net": 0.2
   },
   "nav": {
-    "display": "$74.09",
-    "value": 74.09,
-    "asOfDate": "Dec 29 2026"
+    "display": "$74.07",
+    "value": 74.07,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$74.17",
-    "value": 74.17,
-    "asOfDate": "Dec 29 2026"
+    "display": "$74.19",
+    "value": 74.19,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.11%",
-    "value": 0.11
+    "display": "0.16%",
+    "value": 0.16
   },
   "aum": {
     "display": "$2.8B",
@@ -64,18 +64,18 @@
     "dividendYieldText": "4.36%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 5.39,
-    "secYieldText": "5.39%",
+    "secYield": 5.36,
+    "secYieldText": "5.36%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-28",
+    "secYieldAsOf": "2026-12-29",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 29 2026",
-      "ytd": -0.54,
-      "yr1": -1.19,
-      "yr3": 3.13,
+      "asOfDate": "Dec 30 2026",
+      "ytd": -0.56,
+      "yr1": -1.72,
+      "yr3": 2.88,
       "yr5": null,
       "yr10": null,
       "sinceInception": null
@@ -439,19 +439,19 @@
       "holdings/014.json"
     ],
     "pageSize": 250,
-    "totalRows": 3398,
-    "asOfDate": "2026-12-29",
+    "totalRows": 3413,
+    "asOfDate": "2026-12-30",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 29 2026"
+    "asOf": "Dec 30 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 780,
-    "asOfDate": "2026-12-30",
+    "totalRows": 781,
+    "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 30 2026"
+    "asOf": "Dec 31 2026"
   }
 }

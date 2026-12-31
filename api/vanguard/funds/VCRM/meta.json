@@ -36,18 +36,18 @@
     "net": 0.12
   },
   "nav": {
-    "display": "$72.33",
-    "value": 72.33,
-    "asOfDate": "Dec 29 2026"
+    "display": "$72.55",
+    "value": 72.55,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$72.33",
-    "value": 72.33,
-    "asOfDate": "Dec 29 2026"
+    "display": "$72.57",
+    "value": 72.57,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0
+    "display": "0.02%",
+    "value": 0.02
   },
   "aum": {
     "display": "$3.3B",
@@ -64,17 +64,17 @@
     "dividendYieldText": "3.35%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 4.56,
-    "secYieldText": "4.56%",
+    "secYield": 4.58,
+    "secYieldText": "4.58%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-28",
+    "secYieldAsOf": "2026-12-29",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 29 2026",
-      "ytd": -0.64,
-      "yr1": -0.6,
+      "asOfDate": "Dec 30 2026",
+      "ytd": -0.34,
+      "yr1": -1.12,
       "yr3": null,
       "yr5": null,
       "yr10": null,
@@ -341,19 +341,19 @@
       "holdings/015.json"
     ],
     "pageSize": 250,
-    "totalRows": 3504,
-    "asOfDate": "2026-12-29",
+    "totalRows": 3502,
+    "asOfDate": "2026-12-30",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 29 2026"
+    "asOf": "Dec 30 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 535,
-    "asOfDate": "2026-12-30",
+    "totalRows": 536,
+    "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 30 2026"
+    "asOf": "Dec 31 2026"
   }
 }

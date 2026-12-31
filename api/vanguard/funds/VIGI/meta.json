@@ -36,18 +36,18 @@
     "net": 0.07
   },
   "nav": {
-    "display": "$96.50",
-    "value": 96.5,
-    "asOfDate": "Dec 29 2026"
+    "display": "$96.31",
+    "value": 96.31,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$96.65",
-    "value": 96.65,
-    "asOfDate": "Dec 29 2026"
+    "display": "$96.47",
+    "value": 96.47,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.16%",
-    "value": 0.16
+    "display": "0.17%",
+    "value": 0.17
   },
   "aum": {
     "display": "$9.1B",
@@ -72,12 +72,12 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 29 2026",
-      "ytd": 7.99,
-      "yr1": 7.22,
-      "yr3": 8.94,
-      "yr5": 4.57,
-      "yr10": 8.83,
+      "asOfDate": "Dec 30 2026",
+      "ytd": 7.78,
+      "yr1": 7.03,
+      "yr3": 8.72,
+      "yr5": 4.46,
+      "yr10": 8.77,
       "sinceInception": null
     },
     "quarterEnd": {
@@ -511,9 +511,9 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2760,
-    "asOfDate": "2026-12-30",
+    "totalRows": 2761,
+    "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 30 2026"
+    "asOf": "Dec 31 2026"
   }
 }

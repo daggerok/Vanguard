@@ -36,18 +36,18 @@
     "net": 0.3
   },
   "nav": {
-    "display": "$49.15",
-    "value": 49.15,
-    "asOfDate": "Dec 29 2026"
+    "display": "$49.13",
+    "value": 49.13,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$49.29",
-    "value": 49.29,
-    "asOfDate": "Dec 29 2026"
+    "display": "$49.25",
+    "value": 49.25,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.28%",
-    "value": 0.28
+    "display": "0.24%",
+    "value": 0.24
   },
   "aum": {
     "display": "$439.4M",
@@ -64,17 +64,17 @@
     "dividendYieldText": "4.72%",
     "dividendYieldKind": "Vanguard published distribution yield",
     "dividendYieldAsOf": "2026-11-02",
-    "secYield": 6.36,
-    "secYieldText": "6.36%",
+    "secYield": 6.32,
+    "secYieldText": "6.32%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-28",
+    "secYieldAsOf": "2026-12-29",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 29 2026",
-      "ytd": 0.73,
-      "yr1": 0.02,
+      "asOfDate": "Dec 30 2026",
+      "ytd": 0.68,
+      "yr1": -0.33,
       "yr3": null,
       "yr5": null,
       "yr10": null,
@@ -278,19 +278,19 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1342,
-    "asOfDate": "2026-12-29",
+    "totalRows": 1364,
+    "asOfDate": "2026-12-30",
     "source": "Vanguard investor profile holdings (IRR AdditionalFundData)",
-    "asOf": "Dec 29 2026"
+    "asOf": "Dec 30 2026"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 397,
-    "asOfDate": "2026-12-30",
+    "totalRows": 398,
+    "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
-    "asOf": "Dec 30 2026"
+    "asOf": "Dec 31 2026"
   }
 }
