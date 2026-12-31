@@ -74,10 +74,10 @@
     "monthEnd": {
       "asOfDate": "Dec 30 2026",
       "ytd": -5.78,
-      "yr1": -6.23,
-      "yr3": 3.63,
-      "yr5": -1.7,
-      "yr10": 2.34,
+      "yr1": -6.32,
+      "yr3": 3.6,
+      "yr5": -1.72,
+      "yr10": 2.33,
       "sinceInception": null
     },
     "quarterEnd": {
