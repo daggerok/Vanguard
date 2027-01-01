@@ -36,18 +36,18 @@
     "net": 0.15
   },
   "nav": {
-    "display": "$62.26",
-    "value": 62.26,
-    "asOfDate": "Dec 30 2026"
+    "display": "$61.96",
+    "value": 61.96,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$62.18",
-    "value": 62.18,
-    "asOfDate": "Dec 30 2026"
+    "display": "$61.62",
+    "value": 61.62,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.13%",
-    "value": -0.13
+    "display": "-0.55%",
+    "value": -0.55
   },
   "aum": {
     "display": "$6.0B",
@@ -60,21 +60,21 @@
     }
   },
   "yields": {
-    "dividendYield": 5.87,
-    "dividendYieldText": "5.87%",
+    "dividendYield": 9.19,
+    "dividendYieldText": "9.19%",
     "dividendYieldKind": "Vanguard published distribution yield",
-    "dividendYieldAsOf": "2026-11-02",
+    "dividendYieldAsOf": "2026-12-17",
     "secYield": 6.94,
     "secYieldText": "6.94%",
     "secYieldKind": "official 30-day SEC yield",
-    "secYieldAsOf": "2026-12-29",
+    "secYieldAsOf": "2026-12-30",
     "unsubsidizedSecYield": null
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 30 2026",
-      "ytd": -1.95,
-      "yr1": -3.49,
+      "asOfDate": "Dec 31 2026",
+      "ytd": -2.42,
+      "yr1": -2.42,
       "yr3": 4.84,
       "yr5": 1.05,
       "yr10": 2.79,
@@ -89,7 +89,7 @@
       "yr10": null,
       "sinceInception": null
     },
-    "derivedFrom": "official Vanguard YTD returns; 1-year and 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
+    "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
   },
   "distributions": {
     "frequency": "Monthly",
@@ -1567,7 +1567,7 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3452,
+    "totalRows": 3451,
     "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
     "asOf": "Dec 31 2026"

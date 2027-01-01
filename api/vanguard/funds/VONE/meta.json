@@ -36,18 +36,18 @@
     "net": 0.06
   },
   "nav": {
-    "display": "$330.98",
-    "value": 330.98,
-    "asOfDate": "Dec 30 2026"
+    "display": "$328.07",
+    "value": 328.07,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$330.90",
-    "value": 330.9,
-    "asOfDate": "Dec 30 2026"
+    "display": "$327.97",
+    "value": 327.97,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02
+    "display": "-0.03%",
+    "value": -0.03
   },
   "aum": {
     "display": "$9.5B",
@@ -705,7 +705,7 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4130,
+    "totalRows": 4129,
     "asOfDate": "2026-12-31",
     "source": "Vanguard IRR AdditionalFundData historicalPrice + premiumDiscountDetails (official NAV/market price/premium-discount, primary) + Yahoo Finance public chart API (OHLC/adjusted close/volume, and any date range the official windows don't cover; per-row provenance in the `Source` column)",
     "asOf": "Dec 31 2026"

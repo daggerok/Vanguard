@@ -36,18 +36,18 @@
     "net": 0.1
   },
   "nav": {
-    "display": "$74.15",
-    "value": 74.15,
-    "asOfDate": "Dec 30 2026"
+    "display": "$73.91",
+    "value": 73.91,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$74.32",
-    "value": 74.32,
-    "asOfDate": "Dec 30 2026"
+    "display": "$74.06",
+    "value": 74.06,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "0.23%",
-    "value": 0.23
+    "display": "0.20%",
+    "value": 0.2
   },
   "aum": {
     "display": "$6.4B",
@@ -72,9 +72,9 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 30 2026",
-      "ytd": 6.06,
-      "yr1": 5.48,
+      "asOfDate": "Dec 31 2026",
+      "ytd": 5.72,
+      "yr1": 5.72,
       "yr3": 13.4,
       "yr5": 6.54,
       "yr10": null,
@@ -89,7 +89,7 @@
       "yr10": null,
       "sinceInception": null
     },
-    "derivedFrom": "official Vanguard YTD returns; 1-year and 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
+    "derivedFrom": "official Vanguard YTD and 1-year returns; 3-, 5- and 10-year annualized returns derived from Yahoo Finance adjusted market-price closes (not NAV)"
   },
   "distributions": {
     "frequency": "Quarterly",
