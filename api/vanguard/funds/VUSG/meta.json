@@ -38,16 +38,16 @@
   "nav": {
     "display": "$58.78",
     "value": 58.78,
-    "asOfDate": "Dec 30 2026"
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$58.74",
-    "value": 58.74,
-    "asOfDate": "Dec 30 2026"
+    "display": "$58.15",
+    "value": 58.15,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.07
+    "display": "—",
+    "value": null
   },
   "aum": {
     "display": "$46.1M",
