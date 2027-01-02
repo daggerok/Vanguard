@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:42:59.840Z",
+  "generatedAt": "2027-01-02T06:47:29.745Z",
   "source": {
     "provider": "Vanguard",
     "site": "https://investor.vanguard.com",
@@ -5240,8 +5240,8 @@
       "exchange": "Cboe BZX U.S. Equities Exchange",
       "closePrice": "$63.68",
       "closePriceValue": 63.68,
-      "premiumDiscount": "0.02%",
-      "premiumDiscountValue": 0.02,
+      "premiumDiscount": "—",
+      "premiumDiscountValue": null,
       "distributions": {
         "frequency": "Annually",
         "exDate": "12/23/2025",
@@ -13300,8 +13300,8 @@
       "exchange": "Cboe BZX U.S. Equities Exchange",
       "closePrice": "$58.15",
       "closePriceValue": 58.15,
-      "premiumDiscount": "-0.02%",
-      "premiumDiscountValue": -0.02,
+      "premiumDiscount": "—",
+      "premiumDiscountValue": null,
       "distributions": {
         "frequency": "Annually",
         "exDate": "12/23/2025",
@@ -13423,9 +13423,9 @@
       "inceptionDate": "Nov 14 2025",
       "exchange": "Cboe BZX U.S. Equities Exchange",
       "closePrice": "$69.28",
-      "closePriceValue": 69.28,
-      "premiumDiscount": "-0.06%",
-      "premiumDiscountValue": -0.06,
+      "closePriceValue": 69.279,
+      "premiumDiscount": "—",
+      "premiumDiscountValue": null,
       "distributions": {
         "frequency": "Annually",
         "exDate": "12/23/2025",
@@ -14242,7 +14242,7 @@
         "perfSi": 214.74,
         "maxDrawdown1y": -8.14,
         "maxDrawdown3y": -14.46,
-        "maxDrawdown5y": -15.85,
+        "maxDrawdown5y": -15.84,
         "maxDrawdown10y": -35.21,
         "vsSpy1y": 5.36,
         "vsSpy3y": -1.2,
